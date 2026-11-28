@@ -125,7 +125,7 @@ a{color:#14202b}a:hover{opacity:.88}
 <p style="margin:0 0 6px;font-weight:700">Prefer to talk?</p>
 <p style="margin:0;color:#c9d3dd">[YOUR PHONE] · [YOUR EMAIL]</p>
 </div>
-<form onsubmit="event.preventDefault();alert('Form not connected yet')" style="flex:1 1 460px;min-width:0;background:#faf8f4;color:#14202b;border-radius:24px;padding:32px;display:flex;flex-wrap:wrap;gap:16px">
+<form id="enquiry-form" style="flex:1 1 460px;min-width:0;background:#faf8f4;color:#14202b;border-radius:24px;padding:32px;display:flex;flex-wrap:wrap;gap:16px">
 <label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;flex:1 1 240px">Your name<input type="text" name="name" autocomplete="name" style="width:100%;box-sizing:border-box;min-height:50px;border:1px solid #c9c2b6;border-radius:12px;padding:12px 14px;font:inherit;background:#ffffff;color:#14202b"></label>
 <label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;flex:1 1 240px">Business name<input type="text" name="business" autocomplete="organization" style="width:100%;box-sizing:border-box;min-height:50px;border:1px solid #c9c2b6;border-radius:12px;padding:12px 14px;font:inherit;background:#ffffff;color:#14202b"></label>
 <label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;flex:1 1 240px">Phone<input type="tel" name="phone" autocomplete="tel" style="width:100%;box-sizing:border-box;min-height:50px;border:1px solid #c9c2b6;border-radius:12px;padding:12px 14px;font:inherit;background:#ffffff;color:#14202b"></label>
@@ -134,6 +134,8 @@ a{color:#14202b}a:hover{opacity:.88}
 <label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;flex:1 1 240px">Current website (if any)<input type="url" name="website" placeholder="https://" style="width:100%;box-sizing:border-box;min-height:50px;border:1px solid #c9c2b6;border-radius:12px;padding:12px 14px;font:inherit;background:#ffffff;color:#14202b"></label>
 <label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;flex:1 1 240px;flex-basis:100%">What do you do, and what do you need?<textarea name="message" rows="4" style="width:100%;box-sizing:border-box;min-height:50px;border:1px solid #c9c2b6;border-radius:12px;padding:12px 14px;font:inherit;background:#ffffff;color:#14202b;resize:vertical"></textarea></label>
 <button type="submit" style="display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;background:#ff7a45;color:#14202b;border:0;width:100%;cursor:pointer;font-family:inherit">Send my enquiry</button>
+<div style="position:absolute;left:-9999px" aria-hidden="true"><label>Leave this empty<input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div>
+<p id="form-status" role="status" style="margin:0;width:100%;font-weight:600;color:#14202b"></p>
 <p style="margin:0;font-size:13px;color:#4b5866">We'll only use your details to respond to your enquiry. <a href="privacy.html">Privacy policy</a></p>
 </form>
 </div>
@@ -146,5 +148,27 @@ a{color:#14202b}a:hover{opacity:.88}
 </div>
 
 
+<script>
+{
+const ENDPOINT = ''; // paste the Google Apps Script web app URL here
+const f = document.getElementById('enquiry-form');
+const st = document.getElementById('form-status');
+const btn = f.querySelector('button[type=submit]');
+f.addEventListener('submit', async e => {
+  e.preventDefault();
+  if (f.elements['company_website'].value) return;
+  if (!ENDPOINT) { st.textContent = 'Sorry, the form isn\'t working yet. Please contact us directly.'; return; }
+  if (!f.elements['name'].value.trim() || (!f.elements['email'].value.trim() && !f.elements['phone'].value.trim())) { st.textContent = 'Please add your name and either an email or phone number.'; return; }
+  btn.disabled = true; btn.textContent = 'Sending...'; st.textContent = '';
+  try {
+    await fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(f)) });
+    f.reset(); st.textContent = 'Thanks! We\'ve got your enquiry and will reply within 1 business day.';
+  } catch (err) {
+    st.textContent = 'Sorry, something went wrong. Please try again or contact us directly.';
+  }
+  btn.disabled = false; btn.textContent = 'Send my enquiry';
+});
+}
+</script>
 </body>
 </html>
