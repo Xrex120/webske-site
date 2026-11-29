@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://webske.com.au/sitemap.xml
