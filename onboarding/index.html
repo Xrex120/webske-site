@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get started with your website | Webske</title>
+<meta name="description" content="Tell us about your business so we can write and design your new website.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:#faf8f4;color:#14202b;font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:'Plus Jakarta Sans',sans-serif;letter-spacing:-.02em;line-height:1.15;margin:0}
+a{color:#14202b}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header{padding:20px 0}
+.logo{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px;letter-spacing:-.02em;text-decoration:none}
+.intro{padding:24px 0 8px}
+.eyebrow{margin:0 0 10px;font-size:14px;font-weight:700;letter-spacing:.08em;color:#c2410c;text-transform:uppercase}
+.intro h1{font-size:clamp(32px,6vw,46px);letter-spacing:-.03em;margin-bottom:14px}
+.intro p{margin:0;color:#4b5866;font-size:18px;max-width:600px}
+.progress{margin:28px 0 8px}
+.progress-top{display:flex;justify-content:space-between;font-size:14px;font-weight:600;color:#4b5866;margin-bottom:8px}
+.bar{height:6px;background:#e6e1d8;border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:#ff7a45;border-radius:99px;transition:width .3s}
+.card{background:#fff;border:1px solid #e6e1d8;border-radius:20px;padding:clamp(20px,4vw,36px);margin:16px 0 40px}
+fieldset{border:0;margin:0;padding:0;display:none}
+fieldset.on{display:block}
+legend{padding:0;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:26px;letter-spacing:-.02em;margin-bottom:6px}
+.sub{margin:0 0 24px;color:#4b5866}
+.f{display:flex;flex-direction:column;gap:6px;margin-bottom:20px;font-size:15px;font-weight:600}
+.f small,.hint{font-weight:400;color:#4b5866;font-size:14px;line-height:1.45}
+.opt{font-weight:400;color:#6b7683}
+.row{display:flex;flex-wrap:wrap;gap:0 16px}.row>.f{flex:1 1 240px}
+input[type=text],input[type=email],input[type=tel],input[type=url],textarea,select{width:100%;min-height:50px;border:1px solid #c9c2b6;border-radius:12px;padding:12px 14px;font:inherit;font-size:16px;font-weight:400;background:#fff;color:#14202b}
+textarea{min-height:110px;resize:vertical}
+input:focus,textarea:focus,select:focus,.sw:focus-visible,.choice input:focus-visible+span{outline:3px solid #ff7a45;outline-offset:1px;border-color:#14202b}
+input:user-invalid,textarea:user-invalid{border-color:#b42318}
+.group{border:0;padding:0;margin:0 0 20px}
+.group>.lbl{display:block;font-size:15px;font-weight:600;margin-bottom:8px}
+.choices{display:flex;flex-wrap:wrap;gap:8px}
+.choice{position:relative;font-size:15px;font-weight:600}
+.choice input{position:absolute;opacity:0;width:1px;height:1px}
+.choice span{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1px solid #c9c2b6;border-radius:999px;background:#fff;cursor:pointer}
+.choice input:checked+span{background:#14202b;border-color:#14202b;color:#fff}
+.pkgs{display:grid;gap:10px}
+.pkg{position:relative;font-size:15px;font-weight:400;color:#4b5866}
+.pkg input{position:absolute;opacity:0;width:1px;height:1px}
+.pkg span{display:block;padding:14px 16px;border:1px solid #c9c2b6;border-radius:14px;background:#fff;cursor:pointer;line-height:1.5}
+.pkg b{display:flex;justify-content:space-between;gap:12px;color:#14202b;font-size:16px;margin-bottom:2px}
+.pkg em{font-style:normal}
+.pkg input:checked+span{border-color:#14202b;box-shadow:inset 0 0 0 1px #14202b;background:#f1ede6}
+.pkg input:focus-visible+span{outline:3px solid #ff7a45;outline-offset:1px}
+.check{display:flex;gap:12px;align-items:flex-start;font-size:15px;font-weight:400;margin-bottom:14px}
+.check input{width:22px;height:22px;margin:1px 0 0;flex:none;accent-color:#14202b}
+.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:10px;margin-bottom:14px}
+.sw{aspect-ratio:1;border-radius:14px;border:2px solid transparent;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12);cursor:pointer;padding:0}
+.sw[aria-pressed=true]{border-color:#14202b;box-shadow:inset 0 0 0 3px #fff}
+.custom{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:8px;font-size:15px;font-weight:600}
+.custom input[type=text]{width:130px;min-height:44px;text-transform:uppercase}
+.more{min-height:44px;padding:0 18px;border:1px solid #c9c2b6;border-radius:999px;background:#fff;font:inherit;font-size:15px;font-weight:600;color:#14202b;cursor:pointer}
+.more[aria-expanded=true]{background:#14202b;border-color:#14202b;color:#fff}
+.picker{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:18px;padding:18px;margin:4px 0 12px;border:1px solid #e6e1d8;border-radius:16px;background:#faf8f4}
+.sv{position:relative;aspect-ratio:4/3;border-radius:12px;cursor:crosshair;touch-action:none;background:#f00;grid-row:span 2}
+.sv::before,.sv::after{content:"";position:absolute;inset:0;border-radius:inherit}
+.sv::before{background:linear-gradient(to right,#fff,rgba(255,255,255,0))}
+.sv::after{background:linear-gradient(to top,#000,rgba(0,0,0,0))}
+.sv i{position:absolute;z-index:1;width:20px;height:20px;margin:-10px 0 0 -10px;border:3px solid #fff;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.4),0 1px 4px rgba(0,0,0,.4);pointer-events:none}
+.hue{grid-column:1;-webkit-appearance:none;appearance:none;width:100%;height:18px;border-radius:99px;background:linear-gradient(to right,#f00,#ff0,#0f0,#0ff,#00f,#f0f,#f00);margin:0;cursor:pointer}
+.hue::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:transparent;border:3px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.4),0 1px 4px rgba(0,0,0,.4)}
+.hue::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:transparent;border:3px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.4)}
+.pside{grid-column:2;grid-row:1 / span 2;display:flex;flex-direction:column;gap:10px;font-size:13px;font-weight:600}
+.pside .cmp{display:grid;border-radius:10px;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.pside .cmp span{height:34px;display:flex;align-items:center;justify-content:center;font-size:12px}
+.pside label{display:grid;grid-template-columns:18px 1fr;align-items:center;gap:6px}
+.pside input{min-height:36px!important;padding:6px 8px!important;font-size:14px!important;border-radius:8px!important}
+@media (max-width:560px){.picker{grid-template-columns:1fr}.sv{grid-row:auto}.pside{grid-column:1;grid-row:auto;display:grid;grid-template-columns:repeat(4,1fr);align-items:end}.pside .cmp{grid-column:1 / -1}.pside label{grid-template-columns:1fr;gap:2px}}
+.unsure{margin:14px 0 20px}
+.preview{border:1px solid #e6e1d8;border-radius:16px;overflow:hidden;margin:6px 0 24px;background:#faf8f4}
+.pv-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;background:#fff;border-bottom:1px solid #e6e1d8;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800}
+.pv-hero{padding:26px 18px}
+.pv-hero b{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:22px;letter-spacing:-.02em;line-height:1.2;margin-bottom:6px}
+.pv-hero p{margin:0 0 14px;font-size:14px;opacity:.9}
+.pv-btn{display:inline-block;padding:9px 18px;border-radius:999px;font-weight:700;font-size:14px}
+.pv-note{padding:10px 16px;font-size:13.5px;color:#4b5866;background:#fff;border-top:1px solid #e6e1d8}
+.nav{display:flex;justify-content:space-between;gap:12px;margin-top:28px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;font:inherit;font-weight:700;font-size:16px;cursor:pointer;border:2px solid #14202b}
+.btn-dark{background:#14202b;color:#fff}
+.btn-orange{background:#ff7a45;border-color:#ff7a45;color:#14202b}
+.btn-outline{background:transparent;color:#14202b}
+.btn[disabled]{opacity:.6;cursor:wait}
+.saved{font-size:13.5px;color:#6b7683;text-align:center;margin:-24px 0 40px}
+.err{display:none;margin:16px 0 0;padding:12px 14px;border-radius:12px;background:#fef3f2;color:#912018;font-size:15px}
+.err.on{display:block}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.done{display:none;text-align:center;padding:20px 0}
+.done.on{display:block}
+.done h2{font-size:32px;margin-bottom:12px}
+.done p{color:#4b5866;max-width:520px;margin:0 auto 12px}
+footer{padding:0 0 40px;font-size:14px;color:#6b7683;text-align:center}
+footer a{color:#6b7683}
+@media (max-width:520px){.nav .btn{flex:1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="logo" href="/">Webske</a></header>
+
+<section class="intro" id="intro">
+  <p class="eyebrow">Getting started</p>
+  <h1>Tell us about your business</h1>
+  <p>We use your answers to write your website and choose its look. It takes about 15 minutes. Write the way you'd talk to a customer, and skip anything you're not sure about.</p>
+</section>
+
+<div class="progress" id="progress">
+  <div class="progress-top"><span id="stepname">About your business</span><span id="stepcount">Step 1 of 6</span></div>
+  <div class="bar"><i id="barfill"></i></div>
+</div>
+
+<form class="card" id="f" novalidate>
+<div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="company_url" tabindex="-1" autocomplete="off"></label></div>
+
+<!-- STEP 1 -->
+<fieldset class="on" data-name="About your business">
+  <legend>About your business</legend>
+  <p class="sub">The basics, so we know who you are and how to reach you.</p>
+  <div class="row">
+    <label class="f">Business name<input type="text" name="business_name" required maxlength="120" autocomplete="organization"></label>
+    <label class="f">Your name<input type="text" name="contact_name" required maxlength="120" autocomplete="name"></label>
+  </div>
+  <div class="row">
+    <label class="f">Email<input type="email" name="email" required maxlength="160" autocomplete="email"></label>
+    <label class="f">Phone<input type="tel" name="phone" required maxlength="40" autocomplete="tel"></label>
+  </div>
+  <label class="f">What does your business do?<small>For example: residential electrician, mobile dog groomer, physiotherapy clinic.</small><input type="text" name="industry" required maxlength="200"></label>
+  <label class="f">Where do you work?<small>Suburbs, regions or "Sydney-wide". If you have a shopfront or clinic, include the suburb.</small><input type="text" name="service_area" required maxlength="400"></label>
+  <div class="row">
+    <label class="f">How long have you been in business? <span class="opt">(optional)</span><input type="text" name="years" maxlength="80" placeholder="e.g. Since 2015"></label>
+    <label class="f">Licence or registration numbers <span class="opt">(optional)</span><input type="text" name="licences" maxlength="300" placeholder="e.g. NSW contractor licence 123456C"></label>
+  </div>
+  <label class="f">Your story <span class="opt">(optional)</span><small>How did you get started? What do you enjoy about the work? This helps us write the "About" part of your website.</small><textarea name="story" maxlength="3000"></textarea></label>
+</fieldset>
+
+<!-- STEP 2 -->
+<fieldset data-name="Your services">
+  <legend>Your services</legend>
+  <p class="sub">What you offer and which work you want more of.</p>
+  <label class="f">Your main services <span class="opt">(optional)</span><small>One per line. Add a short note next to any that need explaining.</small><textarea name="services" maxlength="3000"></textarea></label>
+  <label class="f">Which jobs do you want more of? <span class="opt">(optional)</span><small>We'll put these first.</small><textarea name="want_more" maxlength="2000"></textarea></label>
+  <label class="f">Anything you don't do? <span class="opt">(optional)</span><small>This saves you calls about jobs you'd turn down.</small><textarea name="dont_do" maxlength="2000"></textarea></label>
+  <label class="f">Pricing to show on the website <span class="opt">(optional)</span><small>For example: free quotes, a call-out fee, set prices or "from" prices. Leave blank if you'd rather not show prices.</small><textarea name="pricing" maxlength="2000"></textarea></label>
+</fieldset>
+
+<!-- STEP 3 -->
+<fieldset data-name="Your customers">
+  <legend>Your customers</legend>
+  <p class="sub">This is what makes your website sound like you rather than everyone else.</p>
+  <label class="f">Who usually hires you? <span class="opt">(optional)</span><small>For example: homeowners, landlords and agents, builders, NDIS participants, busy families.</small><textarea name="customers" maxlength="2000"></textarea></label>
+  <label class="f">Why do customers choose you? <span class="opt">(optional)</span><small>What do they thank you for? What do you do that others don't?</small><textarea name="why_us" maxlength="3000"></textarea></label>
+  <label class="f">What do customers often ask before booking? <span class="opt">(optional)</span><small>We'll answer these on the website.</small><textarea name="faqs" maxlength="3000"></textarea></label>
+  <label class="f">Warranties or guarantees you offer <span class="opt">(optional)</span><small>Only ones you already offer.</small><textarea name="guarantees" maxlength="2000"></textarea></label>
+  <label class="f">Memberships, qualifications, awards or insurance <span class="opt">(optional)</span><textarea name="accreditations" maxlength="2000"></textarea></label>
+  <label class="f">Link to your Google reviews <span class="opt">(optional)</span><input type="url" name="google_link" maxlength="500" placeholder="https://"></label>
+</fieldset>
+
+<!-- STEP 4 -->
+<fieldset data-name="Contact details">
+  <legend>How customers reach you</legend>
+  <p class="sub">The details that will appear on your website.</p>
+  <div class="row">
+    <label class="f">Phone number to show <span class="opt">(optional)</span><input type="tel" name="show_phone" maxlength="40"></label>
+    <label class="f">Email address to show <span class="opt">(optional)</span><input type="email" name="show_email" maxlength="160"></label>
+  </div>
+  <div class="group" role="radiogroup" aria-labelledby="loc-l">
+    <span class="lbl" id="loc-l">Should your address be shown?</span>
+    <div class="choices">
+      <label class="choice"><input type="radio" name="location_display" value="Show full address"><span>Show my full address</span></label>
+      <label class="choice"><input type="radio" name="location_display" value="Suburb only"><span>Suburb only</span></label>
+      <label class="choice"><input type="radio" name="location_display" value="Service area only"><span>No address, just my service area</span></label>
+    </div>
+  </div>
+  <label class="f">Full address <span class="opt">(only if you want it shown)</span><input type="text" name="address" maxlength="300" autocomplete="street-address"></label>
+  <label class="f">Opening hours <span class="opt">(optional)</span><input type="text" name="hours" maxlength="300" placeholder="e.g. Mon–Fri 7am–5pm, Sat by appointment"></label>
+  <div class="group">
+    <span class="lbl">How should customers get in touch?</span>
+    <div class="choices">
+      <label class="choice"><input type="checkbox" name="contact_methods" value="Phone call"><span>Phone call</span></label>
+      <label class="choice"><input type="checkbox" name="contact_methods" value="Text message"><span>Text message</span></label>
+      <label class="choice"><input type="checkbox" name="contact_methods" value="Email"><span>Email</span></label>
+      <label class="choice"><input type="checkbox" name="contact_methods" value="Quote request form"><span>Quote request form</span></label>
+      <label class="choice"><input type="checkbox" name="contact_methods" value="Online booking"><span>Online booking</span></label>
+    </div>
+  </div>
+  <label class="f">Social media links <span class="opt">(optional)</span><small>Facebook, Instagram, LinkedIn and so on.</small><textarea name="socials" maxlength="1000" style="min-height:80px"></textarea></label>
+</fieldset>
+
+<!-- STEP 5 -->
+<fieldset data-name="Look and feel">
+  <legend>Look and feel</legend>
+  <p class="sub">Pick the main colour for your website. We'll build the rest of the colours around it.</p>
+  <span class="lbl" style="display:block;font-size:15px;font-weight:600;margin-bottom:8px">Your main colour</span>
+  <div class="swatches" id="swatches"></div>
+  <div class="custom"><button type="button" class="more" id="more" aria-expanded="false" aria-controls="picker">More colours</button><label for="chex">Colour code</label><input type="text" id="chex" placeholder="#000000" maxlength="7"></div>
+  <div class="picker" id="picker" hidden>
+    <div class="sv" id="sv" tabindex="0" role="slider" aria-label="Shade. Use arrow keys to change"><i id="svdot"></i></div>
+    <input type="range" class="hue" id="hue" min="0" max="359" value="0" aria-label="Colour">
+    <div class="pside">
+      <div class="cmp"><span id="cnew">New</span></div>
+      <label>R<input type="text" inputmode="numeric" id="cr" maxlength="3" aria-label="Red, 0 to 255"></label>
+      <label>G<input type="text" inputmode="numeric" id="cg" maxlength="3" aria-label="Green, 0 to 255"></label>
+      <label>B<input type="text" inputmode="numeric" id="cb" maxlength="3" aria-label="Blue, 0 to 255"></label>
+    </div>
+  </div>
+  <span class="hint">Already have a brand colour, such as on your logo or van? Type its colour code, or find it under More colours.</span>
+  <label class="check unsure"><input type="checkbox" id="unsure"><span>I'm not sure. Choose a colour for me.</span></label>
+  <input type="hidden" name="colour" id="colour">
+  <div class="preview" id="pv" aria-live="polite">
+    <div class="pv-nav"><span id="pvname">Your Business</span><span class="pv-btn" id="pvbtn1">Call now</span></div>
+    <div class="pv-hero" id="pvhero"><b>Quality work, done right</b><p>A quick preview of your colour on a website.</p><span class="pv-btn" id="pvbtn2">Get a free quote</span></div>
+    <div class="pv-note" id="pvnote">This is only a rough preview. We'll check your colours are easy to read and may adjust the shade slightly.</div>
+  </div>
+  <div class="group">
+    <span class="lbl">How should your website feel? <span class="opt" style="font-weight:400">(pick up to 3)</span></span>
+    <div class="choices" id="tone">
+      <label class="choice"><input type="checkbox" name="tone" value="Friendly"><span>Friendly</span></label>
+      <label class="choice"><input type="checkbox" name="tone" value="Professional"><span>Professional</span></label>
+      <label class="choice"><input type="checkbox" name="tone" value="Down-to-earth"><span>Down-to-earth</span></label>
+      <label class="choice"><input type="checkbox" name="tone" value="Calm and caring"><span>Calm and caring</span></label>
+      <label class="choice"><input type="checkbox" name="tone" value="Premium"><span>Premium</span></label>
+      <label class="choice"><input type="checkbox" name="tone" value="Bold"><span>Bold</span></label>
+      <label class="choice"><input type="checkbox" name="tone" value="Modern"><span>Modern</span></label>
+    </div>
+  </div>
+  <div class="group" role="radiogroup" aria-labelledby="logo-l">
+    <span class="lbl" id="logo-l">Do you have a logo?</span>
+    <div class="choices">
+      <label class="choice"><input type="radio" name="logo" value="Yes"><span>Yes</span></label>
+      <label class="choice"><input type="radio" name="logo" value="No, use my business name"><span>No, just use my business name</span></label>
+    </div>
+  </div>
+  <div class="group" role="radiogroup" aria-labelledby="ph-l">
+    <span class="lbl" id="ph-l">Do you have photos of your work, team or premises?</span>
+    <div class="choices">
+      <label class="choice"><input type="radio" name="photos" value="Yes, plenty"><span>Yes, plenty</span></label>
+      <label class="choice"><input type="radio" name="photos" value="A few"><span>A few</span></label>
+      <label class="choice"><input type="radio" name="photos" value="None yet"><span>None yet</span></label>
+    </div>
+  </div>
+</fieldset>
+
+<!-- STEP 6 -->
+<fieldset data-name="Final details">
+  <legend>Final details</legend>
+  <p class="sub">Almost done.</p>
+  <div class="group" role="radiogroup" aria-labelledby="pk-l">
+    <span class="lbl" id="pk-l">Which package are you interested in?</span>
+    <div class="pkgs">
+      <label class="pkg"><input type="radio" name="package" value="Starter ($349)"><span><b>Starter <em>$349</em></b>A complete website with your welcome, about, services, why choose us, FAQs and contact sections. A menu at the top takes visitors straight to each section.</span></label>
+      <label class="pkg"><input type="radio" name="package" value="Launch ($549)"><span><b>Launch <em>$549</em></b>Everything in Starter, plus we set up your hosting and put your website live for you.</span></label>
+      <label class="pkg"><input type="radio" name="package" value="Premium ($1,499)"><span><b>Premium <em>$1,499</em></b>Everything in Launch, plus custom animations and 12 months of support.</span></label>
+      <label class="pkg"><input type="radio" name="package" value="Not sure yet"><span><b>Not sure yet</b>We'll help you choose.</span></label>
+    </div>
+  </div>
+  <div class="group" role="radiogroup" aria-labelledby="dm-l">
+    <span class="lbl" id="dm-l">Do you own a web address (domain)?</span>
+    <div class="choices">
+      <label class="choice"><input type="radio" name="domain_status" value="Yes"><span>Yes</span></label>
+      <label class="choice"><input type="radio" name="domain_status" value="No"><span>No</span></label>
+      <label class="choice"><input type="radio" name="domain_status" value="Not sure"><span>Not sure</span></label>
+    </div>
+  </div>
+  <label class="f">Your web address, or ones you'd like <span class="opt">(optional)</span><input type="text" name="domain" maxlength="300" placeholder="e.g. smithelectrical.com.au"></label>
+  <label class="f">Anything else we should know? <span class="opt">(optional)</span><textarea name="extra" maxlength="3000"></textarea></label>
+  <div class="group" role="radiogroup" aria-labelledby="fc-l">
+    <span class="lbl" id="fc-l">Footer credit</span>
+    <p class="hint" style="margin:0 0 10px">Our prices include a small "Website by Webske" link at the bottom of your website. You can have it removed for a one-off $99.</p>
+    <div class="choices">
+      <label class="choice"><input type="radio" name="footer_credit" value="Include credit" checked><span>Keep the credit (included)</span></label>
+      <label class="choice"><input type="radio" name="footer_credit" value="Remove credit (+$99)"><span>Remove it, +$99</span></label>
+    </div>
+  </div>
+  <label class="check"><input type="checkbox" name="portfolio" value="Yes"><span>Webske can show my finished website as an example of its work.</span></label>
+  <label class="check"><input type="checkbox" name="privacy" value="Agreed" required><span>I agree to Webske keeping these details to build my website, as set out in the <a href="/privacy.html" target="_blank" rel="noopener">privacy policy</a>.</span></label>
+</fieldset>
+
+<div class="err" id="err" role="alert"></div>
+<div class="nav">
+  <button type="button" class="btn btn-outline" id="back" hidden>Back</button>
+  <button type="button" class="btn btn-dark" id="next" style="margin-left:auto">Next</button>
+  <button type="submit" class="btn btn-orange" id="send" hidden style="margin-left:auto">Send to Webske</button>
+</div>
+
+<div class="done" id="done" role="status">
+  <h2>Thanks<span id="donename"></span>!</h2>
+  <p>We've got everything. We'll be in touch within 1 business day to ask for your logo and photos and to confirm the next steps.</p>
+</div>
+</form>
+<p class="saved" id="saved">Your answers are saved on this device as you go.</p>
+<footer><a href="/privacy.html">Privacy policy</a></footer>
+</div>
+
+<script>
+const ENDPOINT = 'https://script.google.com/macros/s/AKfycbzMRE5rhH6VLIUxojLY7ZtCWft60Ys7UQc6x2lzIlupr6gcZiPrHbsZ9Y_G4D_OFjo/exec'; // Google Apps Script web app for onboarding
+const KEY = 'webske-onboarding-draft';
+const f = document.getElementById('f');
+const steps = [...f.querySelectorAll('fieldset')];
+const $ = id => document.getElementById(id);
+let cur = 0, ready = false;
+
+/* ---------- Steps ---------- */
+function show(i){
+  steps.forEach((s,j)=>s.classList.toggle('on',j===i));
+  cur = i;
+  $('stepname').textContent = steps[i].dataset.name;
+  $('stepcount').textContent = 'Step '+(i+1)+' of '+steps.length;
+  $('barfill').style.width = ((i+1)/steps.length*100)+'%';
+  $('back').hidden = i===0;
+  $('next').hidden = i===steps.length-1;
+  $('send').hidden = i!==steps.length-1;
+  $('err').classList.remove('on');
+  if(i===4) updatePreview();
+  save();
+}
+function valid(i){
+  const bad = [...steps[i].querySelectorAll('input,textarea')].filter(el=>!el.checkValidity());
+  if(!bad.length) return true;
+  bad[0].reportValidity(); bad[0].focus();
+  return false;
+}
+function scrollTop(){ $('progress').scrollIntoView({behavior:'smooth',block:'start'}); }
+$('next').onclick = ()=>{ if(valid(cur)){ show(cur+1); scrollTop(); } };
+$('back').onclick = ()=>{ show(cur-1); scrollTop(); };
+
+/* ---------- Colour ---------- */
+const SWATCHES = [
+  ['#14202B','Navy'],['#1D4ED8','Royal blue'],['#0E7490','Teal'],['#0F766E','Sea green'],
+  ['#15803D','Green'],['#3F6212','Olive'],['#CA8A04','Mustard'],['#EA580C','Orange'],
+  ['#C2410C','Burnt orange'],['#B91C1C','Red'],['#881337','Maroon'],['#BE185D','Pink'],
+  ['#6D28D9','Purple'],['#7C5C3B','Brown'],['#374151','Charcoal'],['#111111','Black']
+];
+let colour = '', colourLabel = '';
+$('swatches').innerHTML = SWATCHES.map(s=>'<button type="button" class="sw" style="background:'+s[0]+'" data-c="'+s[0]+'" data-n="'+s[1]+'" aria-pressed="false" aria-label="'+s[1]+'" title="'+s[1]+'"></button>').join('');
+function lum(hex){ return [1,3,5].map(i=>parseInt(hex.substr(i,2),16)/255).map(v=>v<=.04045?v/12.92:Math.pow((v+.055)/1.055,2.4)).reduce((a,v,i)=>a+v*[.2126,.7152,.0722][i],0); }
+function cr(a,b){ let x=lum(a),y=lum(b); if(x<y)[x,y]=[y,x]; return (x+.05)/(y+.05); }
+function setColour(hex,label,fromPicker){
+  colour = hex ? hex.toUpperCase() : ''; colourLabel = label||'';
+  document.querySelectorAll('.sw').forEach(b=>b.setAttribute('aria-pressed', b.dataset.c===colour));
+  if(colour){ $('unsure').checked = false; if(document.activeElement!==$('chex')) $('chex').value = colour; if(!fromPicker) syncPicker(colour); }
+  $('colour').value = $('unsure').checked ? 'Not sure, Webske to choose' : colour ? colour+(colourLabel?' ('+colourLabel+')':' (custom)') : '';
+  updatePreview(); save();
+}
+function updatePreview(){
+  const pv = $('pv'), c = $('unsure').checked || !colour ? '#14202B' : colour;
+  const onC = cr(c,'#FFFFFF') >= cr(c,'#14202B') ? '#FFFFFF' : '#14202B';
+  const name = (f.business_name.value||'').trim() || 'Your Business';
+  $('pvname').textContent = name; $('pvname').style.color = cr(c,'#FFFFFF')>=3 ? c : '#14202B';
+  $('pvhero').style.background = c; $('pvhero').style.color = onC;
+  [$('pvbtn1')].forEach(b=>{ b.style.background=c; b.style.color=onC; });
+  $('pvbtn2').style.background = onC; $('pvbtn2').style.color = c;
+  pv.style.opacity = $('unsure').checked ? .55 : 1;
+  $('pvnote').textContent = $('unsure').checked ? "No problem. We'll suggest a colour that suits your business."
+    : !colour ? 'Tap a colour to see a rough preview.'
+    : Math.max(cr(c,'#FFFFFF'),cr(c,'#14202B')) < 4.5 ? "This shade is hard to read text on, so we'll adjust it slightly while keeping your colour."
+    : "This is only a rough preview. We'll check your colours are easy to read and may adjust the shade slightly.";
+}
+$('swatches').onclick = e=>{ const b=e.target.closest('.sw'); if(b) setColour(b.dataset.c,b.dataset.n); };
+/* More colours picker (hue + shade square + RGB) */
+let hsv = {h:0,s:0,v:0};
+const hex2rgb = x=>[1,3,5].map(i=>parseInt(x.substr(i,2),16));
+const rgb2hex = a=>'#'+a.map(v=>Math.max(0,Math.min(255,Math.round(v))).toString(16).padStart(2,'0')).join('').toUpperCase();
+function hsv2rgb(h,s,v){ const f=n=>{const k=(n+h/60)%6;return v-v*s*Math.max(0,Math.min(k,4-k,1))}; return [f(5),f(3),f(1)].map(x=>x*255); }
+function rgb2hsv(r,g,b){ r/=255;g/=255;b/=255; const mx=Math.max(r,g,b),mn=Math.min(r,g,b),d=mx-mn; let h=0;
+  if(d){ h=mx===r?((g-b)/d)%6:mx===g?(b-r)/d+2:(r-g)/d+4; h=(h*60+360)%360; }
+  return {h, s:mx?d/mx:0, v:mx}; }
+function drawPicker(){
+  $('sv').style.background = 'hsl('+hsv.h+',100%,50%)';
+  $('svdot').style.left = (hsv.s*100)+'%'; $('svdot').style.top = ((1-hsv.v)*100)+'%';
+  $('hue').value = Math.round(hsv.h);
+  const hex = rgb2hex(hsv2rgb(hsv.h,hsv.s,hsv.v)), rgb = hex2rgb(hex);
+  $('cnew').style.background = hex; $('cnew').style.color = cr(hex,'#FFFFFF')>=cr(hex,'#14202B')?'#fff':'#14202b'; $('cnew').textContent = hex;
+  ['cr','cg','cb'].forEach((id,i)=>{ if(document.activeElement!==$(id)) $(id).value = rgb[i]; });
+  $('sv').setAttribute('aria-valuetext', hex);
+}
+function syncPicker(hex){ const n = rgb2hsv(...hex2rgb(hex)); if(n.s===0||n.v===0) n.h = hsv.h; hsv = n; drawPicker(); }
+function fromHsv(){ drawPicker(); setColour(rgb2hex(hsv2rgb(hsv.h,hsv.s,hsv.v)),'',true); }
+$('more').onclick = ()=>{ const open = $('picker').hidden; $('picker').hidden = !open; $('more').setAttribute('aria-expanded',open);
+  if(open){ if(!colour){ hsv={h:25,s:.85,v:.85}; fromHsv(); } else syncPicker(colour); } };
+let svDrag = false;
+function svAt(e){ const r=$('sv').getBoundingClientRect();
+  hsv.s = Math.max(0,Math.min(1,(e.clientX-r.left)/r.width)); hsv.v = 1-Math.max(0,Math.min(1,(e.clientY-r.top)/r.height)); fromHsv(); }
+$('sv').addEventListener('pointerdown',e=>{ svDrag=true; try{$('sv').setPointerCapture(e.pointerId)}catch(x){} svAt(e); });
+$('sv').addEventListener('pointermove',e=>{ if(svDrag) svAt(e); });
+['pointerup','pointercancel'].forEach(t=>$('sv').addEventListener(t,()=>svDrag=false));
+$('sv').addEventListener('keydown',e=>{ const st=e.shiftKey?.1:.02, m={ArrowLeft:['s',-st],ArrowRight:['s',st],ArrowUp:['v',st],ArrowDown:['v',-st]}[e.key];
+  if(m){ e.preventDefault(); hsv[m[0]] = Math.max(0,Math.min(1,hsv[m[0]]+m[1])); fromHsv(); } });
+$('hue').oninput = e=>{ hsv.h = +e.target.value; fromHsv(); };
+['cr','cg','cb'].forEach(id=>$(id).oninput = ()=>{
+  const v = ['cr','cg','cb'].map(k=>$(k).value.trim());
+  if(v.every(x=>/^\d{1,3}$/.test(x) && +x<=255)) setColour(rgb2hex(v.map(Number)),'');
+});
+$('chex').oninput = e=>{ let v=e.target.value.trim(); if(v && v[0]!=='#') v='#'+v; if(/^#[0-9a-fA-F]{6}$/.test(v)) setColour(v,''); };
+$('unsure').onchange = ()=>{ if($('unsure').checked){ colour=''; colourLabel=''; } setColour(colour,colourLabel); };
+f.business_name.addEventListener('input', updatePreview);
+
+/* Limit tone to 3 */
+$('tone').addEventListener('change', e=>{
+  const on = $('tone').querySelectorAll('input:checked');
+  if(on.length>3){ e.target.checked=false; }
+});
+
+/* ---------- Draft saving (this device only) ---------- */
+function collect(){
+  const o = {};
+  new FormData(f).forEach((v,k)=>{ o[k] = k in o ? o[k]+', '+v : v; });
+  return o;
+}
+function save(){
+  if(!ready) return;
+  try{ const d = collect(); d._colour=colour; d._colourLabel=colourLabel; d._unsure=$('unsure').checked; d._step=cur; localStorage.setItem(KEY, JSON.stringify(d)); }catch(e){}
+}
+function restore(){
+  let d; try{ d = JSON.parse(localStorage.getItem(KEY)||'null'); }catch(e){}
+  if(!d) return;
+  Object.keys(d).forEach(k=>{
+    if(k[0]==='_' || k==='company_url') return;
+    const els = f.querySelectorAll('[name="'+k+'"]');
+    els.forEach(el=>{
+      if(el.type==='checkbox'||el.type==='radio') el.checked = String(d[k]).split(', ').includes(el.value);
+      else if(el.type!=='hidden') el.value = d[k];
+    });
+  });
+  $('unsure').checked = !!d._unsure;
+  setColour(d._colour||'', d._colourLabel||'');
+  if(d._step>0 && d._step<steps.length) show(d._step);
+}
+f.addEventListener('input', save); f.addEventListener('change', save);
+
+/* ---------- Submit ---------- */
+f.addEventListener('submit', async e=>{
+  e.preventDefault();
+  if(!valid(cur)) return;
+  for(let i=0;i<steps.length;i++){ if(!steps[i].querySelector(':invalid')) continue; show(i); valid(i); return; }
+  const err = $('err');
+  if(ENDPOINT.startsWith('PASTE')){ err.textContent="Sorry, this form isn't ready yet. Please contact us and we'll help you get started."; console.warn('Webske: set ENDPOINT to the onboarding web app address'); err.classList.add('on'); return; }
+  const data = collect(); data.form_type = 'onboarding'; data.page = location.href;
+  $('send').disabled = true; $('send').textContent = 'Sending…';
+  try{
+    await fetch(ENDPOINT, { method:'POST', mode:'no-cors', body:new URLSearchParams(data) });
+    try{ localStorage.removeItem(KEY); }catch(x){}
+    steps.forEach(s=>s.classList.remove('on'));
+    document.querySelector('.nav').hidden = true; $('saved').hidden = true; $('progress').hidden = true; $('intro').hidden = true;
+    $('donename').textContent = data.contact_name ? ', '+data.contact_name.split(' ')[0] : '';
+    $('done').classList.add('on'); scrollTop();
+  }catch(x){
+    err.textContent = "Sorry, that didn't send. Check your internet connection and try again. Your answers are still here.";
+    err.classList.add('on');
+    $('send').disabled = false; $('send').textContent = 'Send to Webske';
+  }
+});
+
+show(0); updatePreview(); restore(); ready = true;
+</script>
+</body>
+</html>
