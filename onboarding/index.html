@@ -45,14 +45,6 @@ input:user-invalid,textarea:user-invalid{border-color:#b42318}
 .choice input{position:absolute;opacity:0;width:1px;height:1px}
 .choice span{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1px solid #c9c2b6;border-radius:999px;background:#fff;cursor:pointer}
 .choice input:checked+span{background:#14202b;border-color:#14202b;color:#fff}
-.pkgs{display:grid;gap:10px}
-.pkg{position:relative;font-size:15px;font-weight:400;color:#4b5866}
-.pkg input{position:absolute;opacity:0;width:1px;height:1px}
-.pkg span{display:block;padding:14px 16px;border:1px solid #c9c2b6;border-radius:14px;background:#fff;cursor:pointer;line-height:1.5}
-.pkg b{display:flex;justify-content:space-between;gap:12px;color:#14202b;font-size:16px;margin-bottom:2px}
-.pkg em{font-style:normal}
-.pkg input:checked+span{border-color:#14202b;box-shadow:inset 0 0 0 1px #14202b;background:#f1ede6}
-.pkg input:focus-visible+span{outline:3px solid #ff7a45;outline-offset:1px}
 .check{display:flex;gap:12px;align-items:flex-start;font-size:15px;font-weight:400;margin-bottom:14px}
 .check input{width:22px;height:22px;margin:1px 0 0;flex:none;accent-color:#14202b}
 .swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:10px;margin-bottom:14px}
@@ -254,34 +246,7 @@ footer a{color:#6b7683}
 <fieldset data-name="Final details">
   <legend>Final details</legend>
   <p class="sub">Almost done.</p>
-  <div class="group" role="radiogroup" aria-labelledby="pk-l">
-    <span class="lbl" id="pk-l">Which package are you interested in?</span>
-    <div class="pkgs">
-      <label class="pkg"><input type="radio" name="package" value="Starter ($349)"><span><b>Starter <em>$349</em></b>A complete website with your welcome, about, services, why choose us, FAQs and contact sections. A menu at the top takes visitors straight to each section.</span></label>
-      <label class="pkg"><input type="radio" name="package" value="Launch ($549)"><span><b>Launch <em>$549</em></b>Everything in Starter, plus we set up your hosting and put your website live for you.</span></label>
-      <label class="pkg"><input type="radio" name="package" value="Premium ($1,499)"><span><b>Premium <em>$1,499</em></b>Everything in Launch, plus custom animations and 12 months of support.</span></label>
-      <label class="pkg"><input type="radio" name="package" value="Not sure yet"><span><b>Not sure yet</b>We'll help you choose.</span></label>
-    </div>
-  </div>
-  <div class="group" role="radiogroup" aria-labelledby="dm-l">
-    <span class="lbl" id="dm-l">Do you own a web address (domain)?</span>
-    <div class="choices">
-      <label class="choice"><input type="radio" name="domain_status" value="Yes"><span>Yes</span></label>
-      <label class="choice"><input type="radio" name="domain_status" value="No"><span>No</span></label>
-      <label class="choice"><input type="radio" name="domain_status" value="Not sure"><span>Not sure</span></label>
-    </div>
-  </div>
-  <label class="f">Your web address, or ones you'd like <span class="opt">(optional)</span><input type="text" name="domain" maxlength="300" placeholder="e.g. smithelectrical.com.au"></label>
   <label class="f">Anything else we should know? <span class="opt">(optional)</span><textarea name="extra" maxlength="3000"></textarea></label>
-  <div class="group" role="radiogroup" aria-labelledby="fc-l">
-    <span class="lbl" id="fc-l">Footer credit</span>
-    <p class="hint" style="margin:0 0 10px">Our prices include a small "Website by Webske" link at the bottom of your website. You can have it removed for a one-off $99.</p>
-    <div class="choices">
-      <label class="choice"><input type="radio" name="footer_credit" value="Include credit" checked><span>Keep the credit (included)</span></label>
-      <label class="choice"><input type="radio" name="footer_credit" value="Remove credit (+$99)"><span>Remove it, +$99</span></label>
-    </div>
-  </div>
-  <label class="check"><input type="checkbox" name="portfolio" value="Yes"><span>Webske can show my finished website as an example of its work.</span></label>
   <label class="check"><input type="checkbox" name="privacy" value="Agreed" required><span>I agree to Webske keeping these details to build my website, as set out in the <a href="/privacy.html" target="_blank" rel="noopener">privacy policy</a>.</span></label>
 </fieldset>
 
