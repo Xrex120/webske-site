@@ -47,6 +47,8 @@ a.card:hover{border-color:#14202b;opacity:1}
 .price.pop .amt small,.price.pop p{color:#c9d3dd}
 .price p{margin:6px 0 0;color:#4b5866;font-size:15px}
 .note{font-size:14px;color:#4b5866;margin-top:16px}
+.post-meta{font-size:14px;color:#4b5866;margin:0 0 8px}
+a.card .post-meta{color:#c2410c;font-weight:600;font-size:13px;letter-spacing:.04em;text-transform:uppercase;margin:0 0 10px}
 .quote{background:#14202b;color:#fff;border-radius:24px;padding:40px;margin-top:32px}
 .quote p{margin:0 0 16px;font-family:'Plus Jakarta Sans',sans-serif;font-size:22px;line-height:1.4}
 .quote cite{font-style:normal;color:#c9d3dd;font-size:15px}
