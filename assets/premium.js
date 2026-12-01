@@ -13,6 +13,7 @@
     if (bar) bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
     if (header) header.classList.toggle('is-stuck', h.scrollTop > 24);
     if (stickyBar) stickyBar.classList.toggle('show', h.scrollTop > 520);
+    queueStats();
   }
 
   /* Reveal on scroll */
@@ -31,8 +32,10 @@
     revealables.forEach(function (el) { io.observe(el); });
   }
 
-  /* Number count-up */
-  var counters = document.querySelectorAll('[data-count]');
+  /* Number count-up (the hero stats are scroll-linked instead) */
+  var counters = [].slice.call(document.querySelectorAll('[data-count]')).filter(function (el) {
+    return !el.closest('.prem-stats');
+  });
   function fmt(n) {
     return n >= 1000 ? n.toLocaleString('en-AU') : String(n);
   }
@@ -60,6 +63,28 @@
     counters.forEach(function (el) { co.observe(el); });
   } else {
     counters.forEach(runCount);
+  }
+
+  /* Hero stats: the numbers follow the scroll, so they count up as the stats
+     come in and back down again if you scroll back up. */
+  var statNums = [].slice.call(document.querySelectorAll('.prem-stats [data-count]'));
+  var statTick = false;
+
+  function statFrame() {
+    var vh = window.innerHeight;
+    statNums.forEach(function (el) {
+      var target = parseFloat(el.getAttribute('data-count'));
+      var r = el.getBoundingClientRect();
+      var p = reduced ? 1 : Math.min(1, Math.max(0, (vh - r.top) / (vh * 0.7)));
+      var val = String(Math.round(target * p));
+      if (el.textContent !== val) el.textContent = val;
+    });
+  }
+
+  function queueStats() {
+    if (statTick || !statNums.length) return;
+    statTick = true;
+    requestAnimationFrame(function () { statFrame(); statTick = false; });
   }
 
   /* Pointer spotlight */

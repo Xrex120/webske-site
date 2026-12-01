@@ -29,8 +29,8 @@
 
 /* ---------- Stats ---------- */
 .prem-stats{display:flex;flex-wrap:wrap;gap:16px 40px;margin-top:40px;padding-top:28px;border-top:1px solid #e0d9cd;max-width:720px}
-.prem-stat b{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
-.prem-stat span{font-size:14px;color:#4b5866}
+.prem-stat b{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:48px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.prem-stat > span{font-size:14px;color:#4b5866}
 
 /* ---------- Marquee ---------- */
 .prem-marquee{background:#14202b;color:#fff;padding:18px 0;overflow:hidden;white-space:nowrap;border-top:1px solid #14202b}
@@ -116,7 +116,7 @@ details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 @media (max-width:760px){
   .prem-bar{display:flex}
   .prem-hero{padding-top:32px;padding-bottom:56px}
-  .prem-stat b{font-size:28px}
+  .prem-stat b{font-size:40px}
   .prem-table{font-size:15px}
   .prem-table th,.prem-table td{padding:12px 10px}
   body{padding-bottom:84px}
