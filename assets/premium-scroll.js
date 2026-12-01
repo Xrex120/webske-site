@@ -43,7 +43,7 @@
       var r = tile.getBoundingClientRect();
       var offset = (r.top + r.height / 2 - cy) / vh;
       var rate = parseFloat(tile.dataset.rate || 1);
-      var visible = clamp(1 - Math.abs(offset * rate), 0, 1);
+      var visible = clamp(1 - Math.abs(offset) / rate, 0, 1);
       tile.style.opacity = visible.toFixed(2);
       tile.style.transform = 'translate3d(0,' + (offset * 46).toFixed(1) + 'px,0) scale(' + (0.93 + visible * 0.07).toFixed(3) + ')';
     });
