@@ -1,0 +1,132 @@
+/* Premium page only: motion layer on top of site.css.
+   Every effect is additive — with JavaScript off or reduced motion on,
+   the page renders exactly like the rest of the site. */
+
+/* ---------- Header + reading progress ---------- */
+.prem-progress{position:fixed;top:0;left:0;height:3px;width:0;background:#ff7a45;z-index:50;transition:width .1s linear}
+.site-header{position:sticky;top:0;z-index:40;background:#faf8f4;transition:padding .25s ease,box-shadow .25s ease,background .25s ease}
+.site-header.is-stuck{padding-top:10px;padding-bottom:10px;background:rgba(250,248,244,.94);box-shadow:0 8px 24px rgba(20,32,43,.08);backdrop-filter:saturate(140%) blur(8px)}
+.site-header.is-stuck .logo{font-size:21px}
+
+/* ---------- Hero ---------- */
+.prem-hero{position:relative;overflow:hidden;padding-top:48px;padding-bottom:72px}
+.prem-hero .wrap{position:relative;z-index:2}
+.prem-glow{position:absolute;inset:0;z-index:1;pointer-events:none}
+.prem-glow span{position:absolute;display:block;border-radius:50%;filter:blur(60px);opacity:.5;animation:drift 18s ease-in-out infinite}
+.prem-glow span:nth-child(1){width:420px;height:420px;background:#ffd0bb;top:-140px;right:-60px}
+.prem-glow span:nth-child(2){width:340px;height:340px;background:#dbe7f5;bottom:-160px;left:-80px;animation-delay:-7s}
+.prem-glow span:nth-child(3){width:260px;height:260px;background:#ffe9c7;top:40%;left:45%;animation-delay:-12s}
+@keyframes drift{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(-30px,26px,0) scale(1.08)}}
+
+/* Headline revealed word by word, with a rising mask. */
+.reveal-words .w{display:inline-block;overflow:hidden;vertical-align:bottom}
+.reveal-words .w i{display:inline-block;font-style:normal;transform:translateY(105%);animation:wordUp .8s cubic-bezier(.22,.75,.2,1) forwards}
+@keyframes wordUp{to{transform:translateY(0)}}
+
+.prem-hero .lead{max-width:640px}
+.prem-badge{display:inline-flex;align-items:center;gap:8px;background:#14202b;color:#fff;border-radius:999px;padding:8px 16px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:18px}
+.prem-badge b{color:#ff9a6e;font-weight:800}
+
+/* ---------- Stats ---------- */
+.prem-stats{display:flex;flex-wrap:wrap;gap:16px 40px;margin-top:40px;padding-top:28px;border-top:1px solid #e0d9cd;max-width:720px}
+.prem-stat b{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.prem-stat span{font-size:14px;color:#4b5866}
+
+/* ---------- Marquee ---------- */
+.prem-marquee{background:#14202b;color:#fff;padding:18px 0;overflow:hidden;white-space:nowrap;border-top:1px solid #14202b}
+.prem-marquee .track{display:inline-flex;gap:48px;animation:slide 32s linear infinite;will-change:transform}
+.prem-marquee span{font-family:'Plus Jakarta Sans',sans-serif;font-size:15px;font-weight:700;letter-spacing:.02em;opacity:.9}
+.prem-marquee span::after{content:"·";margin-left:48px;color:#ff7a45}
+.prem-marquee:hover .track{animation-play-state:paused}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* Keep anchored section headings clear of the sticky header */
+main section[id]{scroll-margin-top:88px}
+
+/* ---------- Reveal on scroll ---------- */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,.75,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv-d1{transition-delay:.08s}.rv-d2{transition-delay:.16s}.rv-d3{transition-delay:.24s}
+
+/* ---------- Animation demo cards ---------- */
+.prem-demos{display:flex;flex-wrap:wrap;gap:20px;margin-top:36px}
+.prem-demo{position:relative;flex:1 1 300px;background:#fff;border:1px solid #e6e1d8;border-radius:20px;padding:26px;overflow:hidden;isolation:isolate}
+.prem-demo h3{margin:0 0 6px;font-size:19px}
+.prem-demo p{margin:0;color:#4b5866;font-size:15px}
+.prem-demo .stage{height:96px;margin:0 0 18px;border-radius:14px;background:#faf8f4;border:1px dashed #ddd5c7;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:#4b5866}
+.prem-demo .level{position:absolute;top:18px;right:18px;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#c2410c}
+
+/* Hover lift */
+.lift{transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.lift:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(20,32,43,.12);border-color:#14202b}
+
+/* Spotlight that follows the pointer */
+.spot{--mx:50%;--my:50%}
+.spot::after{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .3s ease;background:radial-gradient(220px circle at var(--mx) var(--my),rgba(255,122,69,.18),transparent 70%)}
+.spot:hover::after{opacity:1}
+
+/* 3D tilt */
+.tilt{transition:transform .18s ease}
+.tilt-inner{transform-style:preserve-3d}
+
+/* Magnetic button */
+.mag{transition:transform .18s ease}
+
+/* Count-up demo */
+.count{font-family:'Plus Jakarta Sans',sans-serif;font-size:30px;font-weight:800}
+
+/* Gradient shimmer text */
+.shimmer{background:linear-gradient(90deg,#c2410c,#ff7a45,#c2410c);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 4s linear infinite;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px}
+@keyframes shimmer{to{background-position:-220% 0}}
+
+/* Demo-stage pieces */
+.demo-count{font-family:'Plus Jakarta Sans',sans-serif;font-size:28px;font-weight:800;letter-spacing:-.02em;color:#14202b}
+.demo-pill{display:inline-flex;align-items:center;gap:8px;background:#14202b;color:#fff;border-radius:999px;padding:10px 18px;font-size:14px;font-weight:700;animation:pillPulse 2.4s ease-in-out infinite}
+.demo-pill::before{content:"";width:8px;height:8px;border-radius:50%;background:#8cc28a}
+@keyframes pillPulse{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(20,32,43,.28)}50%{transform:scale(1.04);box-shadow:0 0 0 12px rgba(20,32,43,0)}}
+.demo-bar{display:inline-flex;align-items:center;background:#14202b;color:#fff;border-radius:10px;padding:8px 12px;font-size:12px;font-weight:600;animation:barSlide 3.6s ease-in-out infinite}
+@keyframes barSlide{0%,12%{transform:translateY(10px);opacity:0}28%,72%{transform:none;opacity:1}88%,100%{transform:translateY(10px);opacity:0}}
+.demo-words{display:inline-flex;gap:2px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px;color:#14202b}
+.demo-words i{display:inline-block;font-style:normal;animation:letterUp 2.8s cubic-bezier(.22,.75,.2,1) infinite}
+.demo-words i:nth-child(2){animation-delay:.12s}
+.demo-words i:nth-child(3){animation-delay:.24s}
+.demo-words i:nth-child(4){animation-delay:.36s}
+.demo-words i:nth-child(5){animation-delay:.48s}
+@keyframes letterUp{0%,8%{transform:translateY(70%);opacity:0}26%,74%{transform:none;opacity:1}92%,100%{transform:translateY(-70%);opacity:0}}
+
+/* Accordion marker */
+details summary{position:relative;padding-right:32px}
+details summary::after{content:"";position:absolute;right:4px;top:50%;width:10px;height:10px;border-right:2px solid #c2410c;border-bottom:2px solid #c2410c;transform:translateY(-70%) rotate(45deg);transition:transform .25s ease}
+details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+
+/* ---------- Sticky mobile enquiry bar ---------- */
+.prem-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:45;display:none;gap:10px;padding:10px;background:rgba(20,32,43,.97);border-radius:18px;box-shadow:0 16px 40px rgba(20,32,43,.3);transform:translateY(140%);transition:transform .35s cubic-bezier(.22,.75,.2,1)}
+.prem-bar.show{transform:none}
+.prem-bar .btn{flex:1;min-height:46px;font-size:15px;padding:0 16px}
+.prem-bar .btn-orange{background:#ff7a45;color:#14202b}
+
+/* ---------- Comparison ---------- */
+.prem-table{border-collapse:collapse;width:100%;margin-top:32px;background:#fff;font-size:16px}
+.prem-table th,.prem-table td{border-bottom:1px solid #e6e1d8;padding:14px 16px;text-align:left;vertical-align:top}
+.prem-table thead th{background:#f1ede6;font-family:'Plus Jakarta Sans',sans-serif;font-size:15px}
+.prem-table td:last-child{color:#14202b;font-weight:600}
+.prem-table td:first-child{color:#4b5866}
+.prem-table tr:last-child td{border-bottom:0}
+
+@media (max-width:760px){
+  .prem-bar{display:flex}
+  .prem-hero{padding-top:32px;padding-bottom:56px}
+  .prem-stat b{font-size:28px}
+  .prem-table{font-size:15px}
+  .prem-table th,.prem-table td{padding:12px 10px}
+  body{padding-bottom:84px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+  .rv{opacity:1;transform:none}
+  .reveal-words .w i{transform:none}
+  .prem-glow span{animation:none}
+  .prem-marquee .track{animation:none}
+  .prem-bar{transform:none}
+}
