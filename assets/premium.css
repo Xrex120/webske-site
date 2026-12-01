@@ -105,6 +105,11 @@ details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 .prem-bar .btn{flex:1;min-height:46px;font-size:15px;padding:0 16px}
 .prem-bar .btn-orange{background:#ff7a45;color:#14202b}
 
+/* ---------- Overture ---------- */
+.prem-overture{background:#14202b;color:#fff;padding:44px 0 48px}
+.prem-overture-line{margin:0;text-align:center;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(26px,5vw,54px);line-height:1.15;letter-spacing:-.02em}
+.prem-overture-line em{font-style:normal;color:#ff7a45}
+
 /* ---------- Comparison ---------- */
 .prem-table{border-collapse:collapse;width:100%;margin-top:32px;background:#fff;font-size:16px}
 .prem-table th,.prem-table td{border-bottom:1px solid #e6e1d8;padding:14px 16px;text-align:left;vertical-align:top}
