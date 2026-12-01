@@ -405,6 +405,7 @@ f.addEventListener('input', save); f.addEventListener('change', save);
 /* ---------- Submit ---------- */
 f.addEventListener('submit', async e=>{
   e.preventDefault();
+  if(f.elements['company_url'] && f.elements['company_url'].value) return; // spam trap filled in: a bot, so don't send
   if(!valid(cur)) return;
   for(let i=0;i<steps.length;i++){ if(!steps[i].querySelector(':invalid')) continue; show(i); valid(i); return; }
   const err = $('err');
