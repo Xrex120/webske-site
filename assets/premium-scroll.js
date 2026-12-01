@@ -59,7 +59,7 @@
     if (impact) {
       var p = progress(impact);
       iwords.forEach(function (word, i) {
-        var rise = clamp((p - i * 0.03) / 0.26, 0, 1);
+        var rise = 1; // the scene now opens the page, so the words start landed
         var e = easeOut(rise);
         var y = (1 - e) * 170;
         var x = 0;
