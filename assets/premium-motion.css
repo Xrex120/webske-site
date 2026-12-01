@@ -60,6 +60,7 @@
 .b-lift:hover{transform:translateY(-5px);box-shadow:0 16px 30px rgba(20,32,43,.24)}
 
 /* Attention pulse */
+.b-pulse{overflow:visible}
 .b-pulse::after{content:"";position:absolute;inset:0;border-radius:999px;border:2px solid #ff7a45;animation:btnPulse 2.4s ease-out infinite}
 @keyframes btnPulse{0%{transform:scale(1);opacity:.7}70%,100%{transform:scale(1.18);opacity:0}}
 
