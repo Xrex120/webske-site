@@ -65,26 +65,49 @@
     counters.forEach(runCount);
   }
 
-  /* Hero stats: the numbers follow the scroll, so they count up as the stats
-     come in and back down again if you scroll back up. */
-  var statNums = [].slice.call(document.querySelectorAll('.prem-stats [data-count]'));
-  var statTick = false;
+  /* Hero stats: count up to the real numbers once the stats come into view, so
+     they never rest on a partial figure. Scrolling them off screen resets them
+     so the count can replay. */
+  var statBlock = document.querySelector('.prem-stats');
+  var statNums = statBlock ? [].slice.call(statBlock.querySelectorAll('[data-count]')) : [];
+  var statState = 0; /* 0 = waiting, 1 = counting, 2 = done */
 
-  function statFrame() {
-    var vh = window.innerHeight;
+  function setStats(p) {
     statNums.forEach(function (el) {
       var target = parseFloat(el.getAttribute('data-count'));
-      var r = el.getBoundingClientRect();
-      var p = reduced ? 1 : Math.min(1, Math.max(0, (vh - r.top) / (vh * 0.7)));
       var val = String(Math.round(target * p));
       if (el.textContent !== val) el.textContent = val;
+      var unit = el.parentNode.querySelector('[data-unit]');
+      if (unit) {
+        var word = Number(val) === 1 ? unit.getAttribute('data-singular') : unit.getAttribute('data-unit');
+        if (unit.textContent !== word) unit.textContent = word;
+      }
     });
   }
 
+  function statRun() {
+    var start = performance.now();
+    function tick(now) {
+      var p = Math.min((now - start) / 800, 1);
+      setStats(1 - Math.pow(1 - p, 3));
+      if (p < 1) requestAnimationFrame(tick);
+      else statState = 2;
+    }
+    requestAnimationFrame(tick);
+  }
+
   function queueStats() {
-    if (statTick || !statNums.length) return;
-    statTick = true;
-    requestAnimationFrame(function () { statFrame(); statTick = false; });
+    if (!statBlock) return;
+    var vh = window.innerHeight;
+    var top = statBlock.getBoundingClientRect().top;
+    if (top > vh) {
+      if (statState !== 0) { setStats(0); statState = 0; }
+      return;
+    }
+    if (statState !== 0 || top > vh * 0.85) return;
+    if (reduced) { setStats(1); statState = 2; return; }
+    statState = 1;
+    statRun();
   }
 
   /* Pointer spotlight */
