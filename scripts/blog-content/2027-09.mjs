@@ -26,7 +26,7 @@ export default [
 <li>The photos are old but the layout works.</li>
 <li>It loads fine and converts fine — it just looks like 2019.</li>
 </ul>
-<p>All four are content jobs, not rebuilds, and they cost a fraction.</p>
+<p>All four are content jobs, not rebuilds, and they <a href="/how-much-does-a-website-cost/">cost a fraction</a>.</p>
 
 <h2>The real question</h2>
 <p>Is the site doing its job: getting found, answering the questions, and making it easy to call? If yes, leave it. If no, work out which of the three is failing before you commission anything.</p>
@@ -80,6 +80,7 @@ export default [
 <li><strong>Say you answer the phone.</strong> "No call centre — you speak to the person doing the work."</li>
 <li><strong>Publish prices.</strong> Franchises often will not, because the local franchisee sets them.</li>
 </ol>
+<p>If you also want the site itself to look as polished as the big brands, that is what <a href="/premium/">Premium</a> is for: a design polish pass and custom animation on the same fast, one-page structure.</p>
 
 <h2>Reviews are the long game</h2>
 <p>You will not have two hundred. You can have twenty recent ones, which is what customers actually weigh. Ask every job, and reply to every review — the reply is where the personal service shows.</p>
@@ -112,7 +113,7 @@ export default [
 </ul>
 
 <h2>When a service area is better</h2>
-<p>For trades and mobile services, a service area section does the job without inviting people to your driveway. "Based in Baulkham Hills, working across the Hills and Parramatta" gives the local signal without the doorbell.</p>
+<p>For <a href="/websites-for-tradies/">trades</a> and mobile services, a service area section does the job without inviting people to your driveway. "Based in Baulkham Hills, working across the Hills and Parramatta" gives the local signal without the doorbell.</p>
 
 <h2>What Google wants</h2>
 <p>For a service area business, you can hide the street address on your Google profile and set service areas instead. Do not, however, list an address you do not operate from — that is a policy breach and a common reason listings get suspended.</p>
@@ -240,7 +241,7 @@ export default [
 <p>Say what they get, not what they do:</p>
 <ul>
 <li><strong>"Get my quote"</strong> — personal, clear.</li>
-<li><strong>"Request a callout"</strong> — good for emergency trades.</li>
+<li><strong>"Request a callout"</strong> — good for emergency <a href="/websites-for-tradies/">trades</a>.</li>
 <li><strong>"Check availability"</strong> — low commitment, high click rate.</li>
 <li><strong>"Send" / "Submit"</strong> — describes a database, not an outcome.</li>
 </ul>
@@ -298,7 +299,7 @@ export default [
 <p>What changed for the customer, plus the practical facts: time taken, cost range, guarantee. One photo of the finished work.</p>
 
 <h2>Where to put them</h2>
-<p>On a single-page site, a case study is a section, not a page. Two or three of them, in the proof area, each with a photo. On a larger site, they can live on their own pages and link from the service sections.</p>
+<p>On a <a href="/small-business-website-design-sydney/">single-page site</a>, a case study is a section, not a page. Two or three of them, in the proof area, each with a photo. On a larger site, they can live on their own pages and link from the service sections. Our own <a href="/work/ne-psychology/">NE Psychology case study</a> keeps it short: the brief, what we built, and the result.</p>
 
 <h2>What to leave out</h2>
 <p>Adjectives, mission statements, and the sentence "we pride ourselves on quality workmanship". None of it survives contact with a reader who is comparing three quotes.</p>
@@ -339,7 +340,7 @@ export default [
 <p>Sometimes it shows something uncomfortable: lots of enquiries from a channel, few bookings. That is a conversion problem — price, response time, or the site promising something the quote does not deliver.</p>
 
 <h2>What analytics cannot do</h2>
-<p>It cannot see the phone calls, which for most trades are the majority. It also cannot see whether the enquiry turned into a job. The question covers both.</p>
+<p>It cannot see the phone calls, which for most <a href="/websites-for-tradies/">trades</a> are the majority. It also cannot see whether the enquiry turned into a job. The question covers both.</p>
 
 <h2>The habit</h2>
 <p>Ask every time, write it down, review quarterly. It is the least glamorous marketing system available and the one that most reliably changes decisions.</p>

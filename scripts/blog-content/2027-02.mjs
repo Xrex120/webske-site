@@ -9,7 +9,7 @@ export default [
     lead: 'January is quiet and February is not. The businesses that win that wave are the ones whose website was already finished when it arrived.',
     body: `
 <p>Every year the same thing happens. The phone is quiet through January, then the first week of February brings a rush: people back from holidays, tax refunds landing, the deck that did not get built in November, the bathroom that finally gets booked.</p>
-<p>It is the best enquiry month of the year for most trades, and it is decided by what your site looked like in January.</p>
+<p>It is the best enquiry month of the year for most <a href="/websites-for-tradies/">trades</a>, and it is decided by what your site looked like in January.</p>
 
 <h2>Three things that decide whether you win it</h2>
 <ol>
@@ -23,7 +23,7 @@ export default [
 <p>If you cannot quote immediately, send a holding message that says when you will. Silence reads as disinterest.</p>
 
 <h2>What to publish in February</h2>
-<p>One post answering the question you are asked most that month. For most trades it is a price question; for clinics it is availability; for services it is turnaround. That single page will do more than a month of social posts.</p>
+<p>One post answering the question you are asked most that month. For most trades it is a price question; for <a href="/who-we-build-for/">clinics</a> it is availability; for services it is turnaround. That single page will do more than a month of social posts.</p>
 
 <h2>And if it is quiet?</h2>
 <p>Then the problem is upstream: you are not visible when people search, or the site does not look worth calling. That is fixable, but it takes weeks, not days — which is why the work belongs in January, not February.</p>
@@ -49,7 +49,7 @@ export default [
 <ul>
 <li><strong>Under five:</strong> looks new or unused. Customers hesitate, especially for anything over a few hundred dollars.</li>
 <li><strong>Ten to twenty, recent:</strong> the point where most customers stop worrying. This is the realistic target for a small local business.</li>
-<li><strong>Fifty plus:</strong> a real advantage in competitive suburbs, but only if the reviews are spread over time rather than dumped in one month.</li>
+<li><strong>Fifty plus:</strong> <a href="/blog/local-seo-for-sydney-small-businesses/">a real advantage in competitive suburbs</a>, but only if the reviews are spread over time rather than dumped in one month.</li>
 </ul>
 <p>A hundred reviews from 2019 with nothing since looks worse than fifteen from the last year.</p>
 
@@ -84,7 +84,7 @@ export default [
     description: 'The shots that do the selling on a trade website, how to take them on a phone, and the ones to leave out.',
     lead: 'You do not need a photographer. You need four specific photos, taken on your phone, in the right light, on the next job.',
     body: `
-<p>Photos are the cheapest credibility a trade business can buy, and most websites have the wrong ones: a stock image of a bloke in a hard hat pointing at a clipboard, or the whole team lined up against a brick wall in 2014.</p>
+<p>Photos are the cheapest credibility a <a href="/websites-for-tradies/">trade business</a> can buy, and most websites have the wrong ones: a stock image of a bloke in a hard hat pointing at a clipboard, or the whole team lined up against a brick wall in 2014.</p>
 <p>Four shots do the work.</p>
 
 <h2>1. The finished job, wide</h2>
@@ -142,15 +142,15 @@ export default [
 </ul>
 
 <h2>What it is not</h2>
-<p>It is not a wall of text. Sections need headings, short paragraphs, photos and space. A good single-page site is skimmable in thirty seconds and readable in five minutes.</p>
+<p>It is not a wall of text. Sections need headings, short paragraphs, photos and space. A good <a href="/small-business-website-design-sydney/">single-page site</a> is skimmable in thirty seconds and readable in five minutes.</p>
 <p>It is also not a permanent ceiling. If you later need a page per service, or a blog, or a careers page, those can be added. Starting single-page does not lock you in.</p>
 
 <h2>When it is the wrong choice</h2>
 <p>When you genuinely serve different audiences with different needs — a business with a trade arm and a retail arm, or a clinic with distinct patient groups. When you have dozens of services. When you need a shop. Those need structure, and structure means pages.</p>
-<p>For most trades and small services in Sydney, though, the decision is five questions long, and five questions fit on one page.</p>
+<p>For most <a href="/websites-for-tradies/">trades</a> and small services in Sydney, though, the decision is five questions long, and five questions fit on one page.</p>
 
 <h2>The practical shape</h2>
-<p>Hero, services, proof, area, pricing, FAQ, contact. Seven sections, one call to action, fast load. That is the whole product, and it is why we can price it at $349.</p>
+<p>Hero, services, proof, area, pricing, FAQ, contact. Seven sections, one call to action, fast load. That is the whole product, and it is why we can price it at <a href="/how-much-does-a-website-cost/">$349</a>.</p>
 `,
     faqs: [
       ['Is a one-page site bad for SEO?', 'No. One page can rank for many terms if the sections are written properly. What hurts is thin content, not the page count.'],
@@ -170,7 +170,7 @@ export default [
 <p>Every small business owner considers building their own site. Some should. Here is the comparison without the sales pitch.</p>
 
 <h2>What DIY actually costs</h2>
-<p>The subscription is the visible cost — often $15 to $50 a month depending on the plan and whether you want a custom domain. Over three years that is roughly $550 to $1,800, which is more than a $349 one-off build, before you count your own time.</p>
+<p>The subscription is the visible cost — often $15 to $50 a month depending on the plan and whether you want a custom domain. Over three years that is roughly $550 to $1,800, which is more than a <a href="/how-much-does-a-website-cost/">$349</a> one-off build, before you count your own time.</p>
 <p>The invisible cost is the time: a weekend to learn the tool, another to get the layout right, another every time you change something. If your hourly rate is high and your weekends are short, that is the real price.</p>
 
 <h2>What DIY does well</h2>
@@ -210,7 +210,7 @@ export default [
     description: 'The single most common website trap in small business, how to check you are not in it, and how to fix it if you are.',
     lead: 'The domain is the only part of your website that cannot be rebuilt. Here is how to make sure it is yours.',
     body: `
-<p>We have seen it dozens of times: a business owner asks for a change to their site and discovers the domain is registered to their old web designer, or to the agency that built it, or to a company that no longer exists.</p>
+<p>We have seen it dozens of times: a business owner asks for a change to their site and discovers the domain is registered to their old <a href="/blog/how-to-choose-a-web-designer-sydney/">web designer</a>, or to the agency that built it, or to a company that no longer exists.</p>
 <p>Everything else on a website can be recreated in a week. The domain cannot. Lose it and you lose your email, your links, your reviews' destination and your search history.</p>
 
 <h2>How to check</h2>
@@ -229,7 +229,7 @@ export default [
 <p>Do this while the relationship is good. It is a two-minute conversation now and a nightmare in five years.</p>
 
 <h2>The other things to keep</h2>
-<p>Hosting login, the Google Business Profile, Google Analytics, Search Console, and any social accounts tied to the business. Ask for all of them when a project ends. A professional will hand them over without fuss, and that is a useful test of who you are working with.</p>
+<p>Hosting login, the <a href="/blog/business-not-showing-on-google-maps-sydney/">Google Business Profile</a>, Google Analytics, Search Console, and any social accounts tied to the business. Ask for all of them when a project ends. A professional will hand them over without fuss, and that is a useful test of who you are working with.</p>
 
 <h2>Our rule</h2>
 <p>We never register a client's domain in our name. If we set it up, it goes in their account with their email, and we ask for access. It costs us nothing and it means nobody is ever locked in.</p>
@@ -289,7 +289,7 @@ export default [
     description: 'The layout decisions that break on a phone, and the five-minute check that catches most of them.',
     lead: 'Four out of five visitors will see your site on a phone. The desktop version is the preview, not the product.',
     body: `
-<p>Most small business websites are designed on a laptop and checked on a laptop. Then most of the traffic arrives on a phone, where the layout has been squeezed into a shape nobody designed for.</p>
+<p>Most <a href="/small-business-website-design-sydney/">small business websites</a> are designed on a laptop and checked on a laptop. Then most of the traffic arrives on a phone, where the layout has been squeezed into a shape nobody designed for.</p>
 
 <h2>The things that break</h2>
 <ul>

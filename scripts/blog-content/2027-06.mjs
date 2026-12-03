@@ -23,7 +23,7 @@ export default [
 <p>Go through the last three months of jobs and send one message with the link. Not a campaign — one text each. Most businesses are five reviews short of a noticeable difference.</p>
 
 <h2>5. Write down your logins</h2>
-<p>Domain registrar, hosting, email, Google Business Profile, analytics. Put them somewhere you would find them if your computer died. This is the least fun item and the one that saves the most pain.</p>
+<p>Domain registrar, hosting, email, <a href="/blog/business-not-showing-on-google-maps-sydney/">Google Business Profile</a>, analytics. Put them somewhere you would find them if your computer died. This is the least fun item and the one that saves the most pain.</p>
 
 <h2>What can wait</h2>
 <p>The logo refresh. The new photos. The redesign. All worth doing, none urgent, and all better done in spring when the work is quieter than it will be in July.</p>
@@ -58,7 +58,7 @@ export default [
 <p>Clarity is what makes people call. A plain site that says what you do, where, and how much is more effective than a beautiful one that says nothing.</p>
 
 <h2>“You can't compete with the big franchises”</h2>
-<p>You cannot outspend them, and you do not need to. You can outrank them locally: real reviews, a complete profile, a fast site, and content about the specific jobs in the specific suburbs they do not care about.</p>
+<p>You cannot outspend them, and you do not need to. You can <a href="/blog/local-seo-for-sydney-small-businesses/">outrank them locally</a>: real reviews, a complete profile, a fast site, and content about the specific jobs in the specific suburbs they do not care about.</p>
 
 <h2>“I need to be on every social platform”</h2>
 <p>You need one channel you actually maintain, and a website that does the selling. An abandoned Instagram is worse than none, and it does not rank for anything.</p>
@@ -128,7 +128,7 @@ export default [
     description: 'The warning signs, the first hour of triage, and why static sites avoid most of this entirely.',
     lead: 'A “this site may be hacked” warning in Google is a five-alarm fire. Here is the calm order of operations.',
     body: `
-<p>Most small business sites are not targets, they are opportunities: automated tools scan for outdated plugins and take whatever they find. You do not need to be interesting to be hit.</p>
+<p>Most <a href="/small-business-website-design-sydney/">small business sites</a> are not targets, they are opportunities: automated tools scan for outdated plugins and take whatever they find. You do not need to be interesting to be hit.</p>
 
 <h2>The warning signs</h2>
 <ul>
@@ -172,7 +172,7 @@ export default [
     description: 'When stock images help, when they actively hurt, and the two places a real photo is non-negotiable.',
     lead: 'Stock photos are not the problem. Stock photos standing in for proof are.',
     body: `
-<p>Every trade website has the same library: the smiling man in a hard hat, the handshake, the house with a perfect lawn. Customers have seen them a thousand times and they have stopped registering as information.</p>
+<p>Every <a href="/websites-for-tradies/">trade website</a> has the same library: the smiling man in a hard hat, the handshake, the house with a perfect lawn. Customers have seen them a thousand times and they have stopped registering as information.</p>
 
 <h2>Where stock works</h2>
 <ul>
@@ -269,7 +269,7 @@ export default [
 </ol>
 
 <h2>Do Google first</h2>
-<p>If you only have time for one, do the profile. It is what appears in the map results where most local searches end, and it is the one customers trust most because they assume it is official.</p>
+<p>If you only have time for one, do the profile. It is what appears in the <a href="/blog/business-not-showing-on-google-maps-sydney/">map results</a> where most <a href="/blog/local-seo-for-sydney-small-businesses/">local searches</a> end, and it is the one customers trust most because they assume it is official.</p>
 
 <h2>Special hours versus regular hours</h2>
 <p>For a one-off closure — a public holiday, a family event — use special hours for the specific date. Changing your regular hours for a single day confuses the listing and sometimes triggers a re-verification.</p>
@@ -323,7 +323,7 @@ export default [
 <p>A carousel, a mission statement, a booking calendar. They need a number and a promise that someone is awake.</p>
 
 <h2>The Google profile side</h2>
-<p>Set your profile hours accurately, including any after-hours arrangement, and make sure the "call" button works. Map results are where most of these searches end.</p>
+<p>Set your profile hours accurately, including any after-hours arrangement, and make sure the "call" button works. <a href="/blog/business-not-showing-on-google-maps-sydney/">Map results</a> are where most of these searches end.</p>
 
 <h2>If you do not do emergencies</h2>
 <p>Say so, plainly, and point them somewhere sensible. It costs nothing and it earns trust with the customers who come back on Monday morning for the non-urgent version.</p>

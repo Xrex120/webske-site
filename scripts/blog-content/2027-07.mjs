@@ -8,7 +8,7 @@ export default [
     description: 'Five changes you can make in sixty minutes that will earn more than a redesign would this quarter.',
     lead: 'No rebuild, no budget, no designer. Five changes, an hour, and a site that works noticeably better.',
     body: `
-<p>July is quiet for most trades, which makes it the best month to do the small things that never get done in a busy one.</p>
+<p>July is quiet for most <a href="/websites-for-tradies/">trades</a>, which makes it the best month to do the small things that never get done in a busy one.</p>
 
 <h2>1. Put your number in the first screen (10 minutes)</h2>
 <p>If it is only in the header, add it to the hero as a button. If it is an image, rebuild it as text and make it tappable. This is the highest-return ten minutes on the list.</p>
@@ -46,11 +46,11 @@ export default [
     description: 'The three things local search actually depends on, explained without jargon or acronyms.',
     lead: 'Local SEO is not a secret technique. It is being findable, credible and nearby when someone searches for your service.',
     body: `
-<p>Strip away the acronyms and local search comes down to three things: what you do, where you are, and whether people trust you. Google's job is to match a search to the best answer, and those three are the whole test.</p>
+<p>Strip away the acronyms and <a href="/blog/local-seo-for-sydney-small-businesses/">local search</a> comes down to three things: what you do, where you are, and whether people trust you. Google's job is to match a search to the best answer, and those three are the whole test.</p>
 
 <h2>What you do</h2>
 <ul>
-<li><strong>Your Google Business Profile category.</strong> One dropdown that decides most of your map visibility.</li>
+<li><strong>Your Google Business Profile category.</strong> One dropdown that decides most of your <a href="/blog/business-not-showing-on-google-maps-sydney/">map visibility</a>.</li>
 <li><strong>Your service sections.</strong> One per service, with the service named in the heading.</li>
 <li><strong>Consistent wording.</strong> The profile and the website should describe the same business in the same words.</li>
 </ul>
@@ -100,7 +100,7 @@ export default [
 <p>The risk is that a slow or unclear website wastes the spend. If people click and leave, you have bought traffic, not work.</p>
 
 <h2>What $500 buys in SEO</h2>
-<p>Not much on its own — it is roughly the cost of a good single-page site, or a few months of someone's time. But the work compounds: reviews, profile completeness, service content and speed keep earning after the invoice is paid.</p>
+<p>Not much on its own — it is roughly <a href="/how-much-does-a-website-cost/">the cost of a good single-page site</a>, or a few months of someone's time. But the work compounds: reviews, profile completeness, service content and speed keep earning after the invoice is paid.</p>
 <p>The catch is timing. Nothing meaningful happens in the first month, and businesses that quit at week three conclude it does not work.</p>
 
 <h2>The order that makes sense</h2>
@@ -152,7 +152,7 @@ export default [
 <p>Colour preferences you are not attached to, a list of every service you have ever offered, and the phrase "modern and clean". Everyone says it, and it means nothing.</p>
 
 <h2>The result</h2>
-<p>With this brief, a designer can quote accurately, build in days rather than weeks, and you can judge the result against something you actually wrote down.</p>
+<p>With this brief, <a href="/blog/how-to-choose-a-web-designer-sydney/">a designer</a> can quote accurately, build in days rather than weeks, and you can judge the result against something you actually wrote down.</p>
 `,
     faqs: [
       ['How long should a brief be?', 'One page. Specific beats long.'],
@@ -169,7 +169,7 @@ export default [
     description: 'When the family angle builds trust, when it reads as an excuse, and how to use it honestly.',
     lead: 'Being a family business is a real advantage in a market of franchises. It stops working the moment it replaces specifics.',
     body: `
-<p>For a lot of Sydney trades, "family owned and operated" is the strongest thing on the website. It signals accountability: a person whose name is on the door, not a call centre that dispatches whoever is closest.</p>
+<p>For a lot of Sydney <a href="/websites-for-tradies/">trades</a>, "family owned and operated" is the strongest thing on the website. It signals accountability: a person whose name is on the door, not a call centre that dispatches whoever is closest.</p>
 <p>It also gets overused to the point of meaning nothing, because every second site says it in the same words.</p>
 
 <h2>When it works</h2>
@@ -248,7 +248,7 @@ export default [
     description: 'How the two work together, what each one is best at, and the details that need to match.',
     lead: 'The profile gets the attention; the website closes the job. Treating them as separate projects is where the leaks happen.',
     body: `
-<p>A customer searching for a plumber sees your map listing first: name, stars, photos, hours, a call button. Many never visit the website at all. The ones who do are checking whether you are worth calling.</p>
+<p>A customer searching for a <a href="/website-design-for/plumbers/">plumber</a> sees your map listing first: name, stars, photos, hours, a call button. Many never visit the website at all. The ones who do are checking whether you are worth calling.</p>
 <p>Both matter, and they do different jobs.</p>
 
 <h2>What the profile does</h2>
@@ -290,10 +290,10 @@ export default [
     description: 'The work worth doing when the phone is quiet, in the order that pays back soonest.',
     lead: 'A quiet month is not a problem to survive. It is the only time you will get to fix the things that make the busy months busier.',
     body: `
-<p>July is quiet for a lot of Sydney trades. It is also the only month where you have the time to do the work that makes spring and summer better.</p>
+<p>July is quiet for a lot of Sydney <a href="/websites-for-tradies/">trades</a>. It is also the only month where you have the time to do the work that makes spring and summer better.</p>
 
 <h2>1. Chase the reviews you never asked for</h2>
-<p>Go through the last six months of jobs and send a message to each customer. Twenty messages, maybe eight reviews. That single afternoon changes your map visibility for the next year.</p>
+<p>Go through the last six months of jobs and send a message to each customer. Twenty messages, maybe eight reviews. That single afternoon changes your <a href="/blog/business-not-showing-on-google-maps-sydney/">map visibility</a> for the next year.</p>
 
 <h2>2. Fix the site</h2>
 <p>The number, the headline, a price, the images, the form. An hour of work from our five-fixes list. Do it now, before the spring rush makes it impossible.</p>

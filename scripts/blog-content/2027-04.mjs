@@ -13,7 +13,7 @@ export default [
 <h2>The routine</h2>
 <ol>
 <li><strong>One line at the top of the site.</strong> "Closed Good Friday to Easter Monday. Back Tuesday 30 March." Adjust for your actual dates.</li>
-<li><strong>Special hours on Google Business Profile.</strong> Set them per date, not as a general rule. This is what shows in map results.</li>
+<li><strong>Special hours on Google Business Profile.</strong> Set them per date, not as a general rule. This is what shows in <a href="/blog/business-not-showing-on-google-maps-sydney/">map results</a>.</li>
 <li><strong>The phone message.</strong> Re-record it or update the greeting. "We're closed until Tuesday" saves everyone a minute.</li>
 <li><strong>Your bookings.</strong> If you have a calendar, block the days. A booking you cannot honour costs more than the day off.</li>
 </ol>
@@ -45,7 +45,7 @@ export default [
     description: 'A walk through every section of a single-page trade site: what goes in it, what to leave out, and why it is in that order.',
     lead: 'Seven sections, in the order a customer makes a decision. Here is what belongs in each one.',
     body: `
-<p>This is the whole structure we build, and the reasoning behind each part. If you are doing it yourself, copy the order.</p>
+<p>This is <a href="/websites-for-tradies/">the whole structure we build</a>, and the reasoning behind each part. If you are doing it yourself, copy the order.</p>
 
 <h2>1. Hero</h2>
 <p>Service, location, one differentiator, one action. "Emergency plumber, Parramatta and the Hills. Same-day callouts. Call 0400 000 000." Nothing else. No mission statement, no carousel.</p>
@@ -89,7 +89,7 @@ export default [
     description: 'Two minutes of image hygiene that helps accessibility, local search and the people using your site on a bad connection.',
     lead: 'Every image on your site carries two pieces of text almost nobody fills in. Both are free, both help.',
     body: `
-<p>When you upload a photo, it has a file name and an alt attribute. Both are read by search engines, and one is read by screen readers. Most small business sites leave them as <code>IMG_4821.jpg</code> and empty.</p>
+<p>When you upload a photo, it has a file name and an alt attribute. Both are read by search engines, and one is read by screen readers. Most <a href="/small-business-website-design-sydney/">small business sites</a> leave them as <code>IMG_4821.jpg</code> and empty.</p>
 
 <h2>File names</h2>
 <p>Rename before uploading: <code>switchboard-replacement-parramatta.jpg</code> instead of <code>IMG_4821.jpg</code>. Use hyphens, lower case, and describe the thing. It is a small signal, but it is also the kind of thing that accumulates across twenty images.</p>
@@ -105,7 +105,7 @@ export default [
 <h2>Why it matters for a local business</h2>
 <ul>
 <li><strong>Accessibility:</strong> it is the difference between a usable site and a frustrating one for a small but real group of customers.</li>
-<li><strong>Image search:</strong> photos can appear in image results, which occasionally brings in work for visual trades.</li>
+<li><strong>Image search:</strong> photos can appear in image results, which occasionally brings in work for visual <a href="/websites-for-tradies/">trades</a>.</li>
 <li><strong>Relevance:</strong> a page full of described images about blocked drains is more clearly about blocked drains.</li>
 </ul>
 
@@ -134,15 +134,15 @@ export default [
 
 <h2>What to show</h2>
 <ul>
-<li><strong>Trade licence number</strong> where your trade is licensed: electrical, plumbing, building, air conditioning, pest control.</li>
-<li><strong>Professional registration</strong> for health practitioners, and provider numbers where relevant.</li>
+<li><strong>Trade licence number</strong> where your trade is licensed: electrical, plumbing, building, air conditioning, <a href="/website-design-for/pest-control/">pest control</a>.</li>
+<li><strong>Professional registration</strong> for <a href="/who-we-build-for/">health practitioners</a>, and provider numbers where relevant.</li>
 <li><strong>Insurance</strong> — public liability, and the amount if you are willing to state it.</li>
 <li><strong>ABN</strong> for anyone invoicing businesses or wanting to be checked.</li>
 </ul>
 
 <h2>Where to put it</h2>
 <p>In the proof section, near the reviews, and again in the footer. It does not need its own page — it needs to be visible without hunting.</p>
-<p>For trades, the licence number is often required on advertising anyway, so putting it on the site is compliance as well as marketing.</p>
+<p>For <a href="/websites-for-tradies/">trades</a>, the licence number is often required on advertising anyway, so putting it on the site is compliance as well as marketing.</p>
 
 <h2>Why it works</h2>
 <p>Because it changes the question. Instead of "can I trust this person", the customer asks "is this licence real", which takes them thirty seconds and usually ends with them being more confident than any testimonial could make them.</p>
@@ -188,7 +188,7 @@ export default [
 <p>Linked in the footer of every page, which is where people look. Not buried in a terms page, not in a pop-up nobody reads.</p>
 
 <h2>The cookie question</h2>
-<p>If you run analytics that sets cookies, say so. If you run advertising pixels, say so clearly. A one-line mention in the policy plus an honest cookie notice covers most small business sites — you rarely need the elaborate consent banners that big publishers use.</p>
+<p>If you run analytics that sets cookies, say so. If you run advertising pixels, say so clearly. A one-line mention in the policy plus an honest cookie notice covers most <a href="/small-business-website-design-sydney/">small business sites</a> — you rarely need the elaborate consent banners that big publishers use.</p>
 
 <h2>The practical version</h2>
 <p>Half a page, written in your own words, checked once by someone who knows the rules for your industry, linked in the footer. Update it when you add a tool that touches customer data.</p>
@@ -215,7 +215,7 @@ export default [
 
 <h2>What Google uses</h2>
 <ol>
-<li><strong>Your profile's location and service area.</strong> The address or service area on your Google Business Profile is the foundation. Get the category right too.</li>
+<li><strong>Your profile's location and service area.</strong> The address or service area on your <a href="/blog/business-not-showing-on-google-maps-sydney/">Google Business Profile</a> is the foundation. Get the category right too.</li>
 <li><strong>Proximity.</strong> How close you are to the searcher. You cannot change this, which is why a suburb or two of coverage is worth more than a national claim.</li>
 <li><strong>Prominence.</strong> Reviews, photos, activity, citations, and links to your website. This is the part you can influence.</li>
 <li><strong>Relevance.</strong> Whether your profile and site clearly say you do that specific job.</li>
@@ -235,7 +235,7 @@ export default [
 <p>Writing "near me" on your page. Faking a location in a suburb you do not service. Creating a profile for every suburb. Google has seen all of it and none of it survives contact with a real search.</p>
 
 <h2>The honest expectation</h2>
-<p>You will appear for searches near where you actually are, for services you clearly offer, with enough reviews to look established. That is a few suburbs wide, and for most trades it is exactly the patch they want.</p>
+<p>You will appear for searches near where you actually are, for services you clearly offer, with enough reviews to look established. That is a few suburbs wide, and for most <a href="/websites-for-tradies/">trades</a> it is exactly the patch they want.</p>
 `,
     faqs: [
       ['Should I put “near me” in my page text?', 'No. Google uses the searcher\'s location. Write for the service and the suburb instead.'],
@@ -318,7 +318,7 @@ export default [
 <p>Do not copy their content. Do not buy reviews. Do not create fake locations. Do not stuff keywords until the page is unreadable. All three work briefly and then cost you everything.</p>
 
 <h2>The realistic expectation</h2>
-<p>Local rankings move in weeks, not days, and they move most for businesses that keep doing small things consistently. If you do the four quick items above and keep asking for reviews, you will usually see movement within two to three months — and often sooner in map results.</p>
+<p>Local rankings move in weeks, not days, and they move most for businesses that keep doing small things consistently. If you do the four quick items above and keep asking for reviews, you will usually see movement within two to three months — and often sooner in <a href="/blog/business-not-showing-on-google-maps-sydney/">map results</a>.</p>
 `,
     faqs: [
       ['Are they ranking because they pay for ads?', 'Ads are labelled. If they appear in the map pack, that is organic ranking, not spend.'],
@@ -341,7 +341,7 @@ export default [
 <ol>
 <li><strong>They notice a problem.</strong> A leaking tap, a wedding date, a sore back.</li>
 <li><strong>They search.</strong> Usually on a phone, usually with a location attached.</li>
-<li><strong>They scan results.</strong> Map pack first, then organic. Your title and reviews decide the click.</li>
+<li><strong>They scan results.</strong> <a href="/blog/business-not-showing-on-google-maps-sydney/">Map pack</a> first, then organic. Your title and reviews decide the click.</li>
 <li><strong>They land on your site.</strong> Three seconds to answer "do you do this, near me".</li>
 <li><strong>They check you out.</strong> Reviews, licence, photos, price.</li>
 <li><strong>They contact you.</strong> Call or form.</li>

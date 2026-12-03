@@ -57,7 +57,7 @@ export default [
     description: 'Why a photo gallery often underperforms, and the two better places to put the same photos.',
     lead: 'A gallery feels like proof. Usually it is a page of photos nobody scrolls, competing with the section that actually sells.',
     body: `
-<p>Every trade site gets asked for one, and it is understandable: the work is visual, so a gallery seems obvious. The problem is where it sits in the decision.</p>
+<p>Every <a href="/websites-for-tradies/">trade site</a> gets asked for one, and it is understandable: the work is visual, so a gallery seems obvious. The problem is where it sits in the decision.</p>
 
 <h2>Why galleries underperform</h2>
 <ul>
@@ -227,7 +227,7 @@ export default [
 <p>Websites are usually funded in bursts: a rebuild every five years, nothing in between. That produces a site that is either brand new or visibly neglected, with no middle ground.</p>
 
 <h2>A realistic annual figure</h2>
-<p>For a single-page site: a few hundred dollars a year covers hosting, a domain, and a handful of small changes. Add a one-off build cost when you build. That is the whole baseline — most of the rest is optional.</p>
+<p>For a <a href="/small-business-website-design-sydney/">single-page site</a>: a few hundred dollars a year covers hosting, a domain, and <a href="/premium/">a handful of small changes</a>. Add a <a href="/how-much-does-a-website-cost/">one-off build cost</a> when you build. That is the whole baseline — most of the rest is optional.</p>
 
 <h2>Where the money goes furthest</h2>
 <ol>
@@ -308,7 +308,7 @@ export default [
 <p>Growth changes the business faster than it changes the website. Two years on, the services have shifted, the prices are different, and the site still describes the version of the business that started out.</p>
 
 <h2>Update or replace?</h2>
-<p><strong>Update</strong> if the structure still matches: the same audience, the same core services, the same order of decision. New prices, new photos, a rewritten headline and an extra section is a week's work and a fraction of the cost.</p>
+<p><strong>Update</strong> if the structure still matches: the same audience, the same core services, the same order of decision. New prices, new photos, a rewritten headline and an extra section is a week's work and <a href="/how-much-does-a-website-cost/">a fraction of the</a> cost.</p>
 <p><strong>Replace</strong> if the shape is wrong: a second audience, a new primary service, or the business has narrowed and the site is still broad.</p>
 
 <h2>The three questions</h2>

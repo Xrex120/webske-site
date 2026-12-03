@@ -52,7 +52,7 @@ export default [
     description: 'When a November sale makes sense for a service business, and the version that just trains customers to wait.',
     lead: 'A plumbing business is not a retailer. But there is a version of Black Friday that works — and a version that quietly costs you money.',
     body: `
-<p>Every November the internet fills with discounts, and trade businesses feel obliged to join in. Mostly they should not, at least not in the retail sense.</p>
+<p>Every November the internet fills with discounts, and <a href="/websites-for-tradies/">trade businesses</a> feel obliged to join in. Mostly they should not, at least not in the retail sense.</p>
 
 <h2>Why retail discounts do not translate</h2>
 <p>A shop discounts to move stock. You do not have stock — you have hours. Discounting your hours in the busiest month of the year means earning less for work you would have got anyway.</p>
@@ -224,7 +224,7 @@ export default [
 </ul>
 
 <h2>What we would change</h2>
-<p>The proof section needs more room than we first gave it. Reviews, licence details and two case studies do more work than any other part of the page, and cramming them into a strip undersells them.</p>
+<p>The proof section needs more room than we first gave it. Reviews, licence details and two <a href="/work/ne-psychology/">case studies</a> do more work than any other part of the page, and cramming them into a strip undersells them.</p>
 <p>The second adjustment: pricing needs a paragraph, not a number. Customers want to know what moves the price, not just the starting point.</p>
 
 <h2>When clients have needed more</h2>
@@ -255,7 +255,7 @@ export default [
 
 <h2>Worth doing</h2>
 <ul>
-<li><strong>Google Business Profile</strong> — the one that matters most.</li>
+<li><strong>Google Business Profile</strong> — <a href="/blog/business-not-showing-on-google-maps-sydney/">the one that matters most</a>.</li>
 <li><strong>Apple Maps</strong> — used by a lot of iPhones, and easy to claim.</li>
 <li><strong>Bing Places</strong> — small effort, feeds other services.</li>
 <li><strong>The main Australian directories</strong> for your industry, plus any local council or chamber of commerce listings.</li>
@@ -297,7 +297,7 @@ export default [
     description: 'Why November is the last realistic window for a site to be live before the January enquiry wave.',
     lead: 'If you want a new site live for the January rush, the build has to start in November. December is already too late.',
     body: `
-<p>Every year, the first week of January brings a flood of enquiries from businesses who want a new website "before things pick up". By then the picking up has already happened.</p>
+<p>Every year, the first week of January brings a flood of enquiries from businesses who want <a href="/small-business-website-design-sydney/">a new website</a> "before things pick up". By then the picking up has already happened.</p>
 
 <h2>Why the deadline is real</h2>
 <ul>
@@ -339,7 +339,7 @@ export default [
     description: 'Why the repair-or-replace question is the best content a trade business can publish, and how to write it.',
     lead: 'It is the question every customer asks before they spend money, and almost no small business answers it on the website.',
     body: `
-<p>Every trade has a version of it. Repair the deck or rebuild it. Service the old unit or replace it. Patch the wall or replaster. The customer has to decide, they do not know how, and whoever explains it clearly tends to get the job.</p>
+<p><a href="/websites-for-tradies/">Every trade</a> has a version of it. Repair the deck or rebuild it. Service the old unit or replace it. Patch the wall or replaster. The customer has to decide, they do not know how, and whoever explains it clearly tends to get the job.</p>
 
 <h2>Why it works so well</h2>
 <ul>
