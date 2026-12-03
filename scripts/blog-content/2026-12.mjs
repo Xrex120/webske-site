@@ -25,7 +25,7 @@ export default [
 <p>If the phone rings through to a message, record a new one that says when you are back. Same for the enquiry form's automatic confirmation email. "Thanks, we'll be in touch within 24 hours" is a lie on 28 December.</p>
 
 <h2>5. Give emergencies somewhere to go</h2>
-<p>Plumbers, electricians, locksmiths and anyone else with after-hours work should say so plainly: "For emergencies call this number, otherwise we will answer on 3 January." Without it, people assume you are unavailable and ring the next name on the list.</p>
+<p><a href="/website-design-for/plumbers/">Plumbers</a>, <a href="/website-design-for/electricians/">electricians</a>, locksmiths and anyone else with after-hours work should say so plainly: "For emergencies call this number, otherwise we will answer on 3 January." Without it, people assume you are unavailable and ring the next name on the list.</p>
 
 <h2>6. Pause anything automated</h2>
 <p>If you run ads, scheduled social posts or a review request sequence, check what will fire while you are away. A scheduled post that says "call us today" on Boxing Day is a small embarrassment that costs nothing to avoid.</p>
@@ -53,7 +53,7 @@ export default [
     description: 'Tappable phone numbers, where they belong, and why a buried number quietly sends customers to your competitors.',
     lead: 'On a phone, a customer who cannot see your number in two seconds will scroll back to Google. The fix costs nothing and takes ten minutes.',
     body: `
-<p>Watch someone use a trade website on a phone. They open it, scan the top of the screen, and either tap a number or leave. The whole decision takes about three seconds, and most of it happens before they have read a single sentence of your carefully written copy.</p>
+<p>Watch someone use a <a href="/websites-for-tradies/">trade website</a> on a phone. They open it, scan the top of the screen, and either tap a number or leave. The whole decision takes about three seconds, and most of it happens before they have read a single sentence of your carefully written copy.</p>
 
 <h2>The number should be tappable</h2>
 <p>A phone number written as plain text is a dead end. On mobile it needs to be a <code>tel:</code> link so a tap starts the call. This is not a nice-to-have: it is the single highest-converting element on most local business sites.</p>
@@ -121,7 +121,7 @@ export default [
 <p>That last point is the important one. Trust is the thing an old site cannot fake, and the thing that loses the job when a younger customer is deciding between you and a competitor with a clean, fast, modern site.</p>
 
 <h2>The lesson</h2>
-<p>Good design and old-school clarity are not opposites. The best small business websites take the honesty of the 1998 version — here is what I do, here is where, here is my number — and put it in something that loads in a second and looks like it was built this decade.</p>
+<p>Good design and old-school clarity are not opposites. The best small business websites take the honesty of the 1998 version — here is what I do, here is where, here is my number — and put it in something that loads in a second and <a href="/premium/">looks like it was built this decade</a>.</p>
 <p>That is the whole brief. It is not complicated, which is exactly why so few sites get it right.</p>
 `,
     faqs: [
@@ -164,7 +164,7 @@ export default [
 <p>The logo, the brand refresh, the Instagram feed embed, the chatbot. None of them will get you a single extra call this quarter, and all of them can eat a month.</p>
 
 <h2>If the list feels long</h2>
-<p>That is usually a sign the site needs rebuilding rather than patching — and that is fine. A single-page build with clear sections, one call to action and a fast load covers items one to six from $349, which is less than most people spend on a logo.</p>
+<p>That is usually a sign the site needs rebuilding rather than patching — and that is fine. A <a href="/small-business-website-design-sydney/">single-page build</a> with clear sections, one call to action and a fast load covers items one to six from <a href="/how-much-does-a-website-cost/">$349</a>, which is less than most people spend on a logo.</p>
 `,
     faqs: [
       ['How long does a rebuild take?', 'A single-page build is usually days, not months. The slow part is almost always getting photos and copy together.'],

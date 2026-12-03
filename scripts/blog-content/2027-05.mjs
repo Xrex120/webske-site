@@ -8,7 +8,7 @@ export default [
     description: 'How to write the winter work into your site now, so the searches find you in June rather than in August.',
     lead: 'Winter work is decided in May. Here is how to make the site say the right things before the cold snap does the selling for you.',
     body: `
-<p>Every trade has a winter job. Blocked drains, failed hot water, heating faults, roof leaks, mould, gutters. In June the phone rings about them; in May the site should already be answering.</p>
+<p><a href="/websites-for-tradies/">Every trade</a> has a winter job. Blocked drains, failed hot water, heating faults, roof leaks, mould, gutters. In June the phone rings about them; in May the site should already be answering.</p>
 
 <h2>Add the season to the heading</h2>
 <p>"Blocked drains in Parramatta" becomes "Blocked drains and stormwater, Parramatta — winter callouts". You are not stuffing a keyword; you are telling a reader in June that this section is for the problem they have right now.</p>
@@ -46,7 +46,7 @@ export default [
     description: 'How the primary category decides which searches you appear for, and how to pick the right one.',
     lead: 'It is one dropdown and it decides most of your map visibility. Most businesses set it in 2019 and have not looked since.',
     body: `
-<p>Your primary category tells Google what you are. It is the strongest relevance signal in the map results, and it is the one setting almost nobody revisits.</p>
+<p>Your primary category tells Google what you are. It is the strongest relevance signal in the <a href="/blog/business-not-showing-on-google-maps-sydney/">map results</a>, and it is the one setting almost nobody revisits.</p>
 
 <h2>How it works</h2>
 <p>You pick one primary category and any number of secondary ones. The primary carries the most weight: it decides which searches you are eligible to appear for. Secondary categories widen the net.</p>
@@ -175,7 +175,7 @@ export default [
     description: 'Six questions to ask, three things to get in writing, and the red flags worth walking away from.',
     lead: 'Most website disasters are visible before the invoice. These six questions take ten minutes and save years.',
     body: `
-<p>You would not pay a builder a deposit without seeing a licence and a written scope. Websites get less scrutiny, partly because the sums feel smaller and partly because nobody knows what to ask.</p>
+<p>You would not pay a builder a deposit without seeing a licence and a written scope. Websites get less scrutiny, partly because the sums feel smaller and partly because nobody knows <a href="/blog/how-to-choose-a-web-designer-sydney/">what to ask</a>.</p>
 
 <h2>The six questions</h2>
 <ol>
@@ -198,7 +198,7 @@ export default [
 <p>A deposit demanded before any scope is agreed. A monthly "maintenance" fee that is really a hostage payment. Refusal to say who owns the domain. Sites in their portfolio that are slow or broken on mobile. And any promise of "guaranteed page one rankings" — nobody can guarantee that, and the ones who do are selling something else.</p>
 
 <h2>What good looks like</h2>
-<p>Clear scope, fixed price, the domain in your name, files you can take with you, and a designer who is happy to explain what they are doing and why. That last one tells you most of what you need to know.</p>
+<p>Clear scope, <a href="/how-much-does-a-website-cost/">fixed price</a>, the domain in your name, files you can take with you, and a designer who is happy to explain what they are doing and why. That last one tells you most of what you need to know.</p>
 `,
     faqs: [
       ['How much deposit is normal?', 'A third to a half for a small build is common. Full payment up front for a fixed-price job is a warning sign.'],
@@ -215,7 +215,7 @@ export default [
     description: 'What “static” means in plain English, why it loads fast, and the trade-off you should know about.',
     lead: 'A static site is a folder of finished pages. No database, no plugins, nothing to break — and almost nothing to slow it down.',
     body: `
-<p>Most small business sites run on a content management system: a database, a theme, a dozen plugins. It is flexible and it is heavy. A static site is simpler: HTML files, an image folder, a stylesheet.</p>
+<p>Most <a href="/small-business-website-design-sydney/">small business sites</a> run on a content management system: a database, a theme, a dozen plugins. It is flexible and it is heavy. A static site is simpler: HTML files, an image folder, a stylesheet.</p>
 
 <h2>What that means in practice</h2>
 <ul>
@@ -229,7 +229,7 @@ export default [
 <p>You cannot log in and restructure the page yourself. Changes go through whoever maintains the site — or, if you are comfortable with HTML, through the files directly. For a single-page site with stable content, that is a small cost. For a business publishing daily and restructuring weekly, a CMS makes more sense.</p>
 
 <h2>What we do for edits</h2>
-<p>Small changes are quick and usually free within the support period. The point is that the site is not held hostage by a platform — the files are yours, and anyone who knows HTML can work on them.</p>
+<p>Small changes are quick and usually free within the support period, which runs for 12 months on <a href="/premium/">Premium</a>. The point is that the site is not held hostage by a platform — the files are yours, and anyone who knows HTML can work on them.</p>
 
 <h2>Why it suits trades and small services</h2>
 <p>Because the content is stable: services, suburbs, prices, proof, contact. That does not change weekly. What changes is a phone number or a price, and that is a two-minute edit.</p>
@@ -281,7 +281,7 @@ export default [
 <p>A new domain sending quotes often lands in junk, because it has no sending history. The three records above help a lot. So does asking the first few customers to check their junk folder.</p>
 
 <h2>Keep it in your name</h2>
-<p>Same rule as the domain: the email account should be yours, with your recovery details. If your web designer set it up, get the login.</p>
+<p>Same rule as the domain: the email account should be yours, with your recovery details. If your <a href="/blog/how-to-choose-a-web-designer-sydney/">web designer</a> set it up, get the login.</p>
 
 <h2>Do not overthink it</h2>
 <p>One mailbox, one address people reply to, correct records. That is the whole job, and it takes an afternoon.</p>

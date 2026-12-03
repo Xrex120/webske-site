@@ -8,7 +8,7 @@ export default [
     description: 'The August checklist that puts your site in front of the spring rush instead of two months behind it.',
     lead: 'Spring searches start in August and peak in October. Everything you want to be found for, you should have published by the end of this month.',
     body: `
-<p>Spring is the busiest season for most home services in Sydney. Decks, paintwork, landscaping, air conditioning, pools, pest control, renovations. The demand arrives in September and everyone is ready for it in November.</p>
+<p>Spring is the busiest season for most home services in Sydney. Decks, paintwork, landscaping, air conditioning, pools, <a href="/website-design-for/pest-control/">pest control</a>, renovations. The demand arrives in September and everyone is ready for it in November.</p>
 
 <h2>1. Publish the spring service sections</h2>
 <p>Whatever your spring job is, make sure there is a section for it with the season in the heading and the suburb named. "Pre-summer air conditioning service, Parramatta" is the phrase someone types in October.</p>
@@ -52,7 +52,7 @@ export default [
 <p>The best time to photograph a job is the moment before you leave, when everything is finished and the light is whatever it is. Five minutes, four shots, done.</p>
 
 <h2>Rule 1: shoot the before first</h2>
-<p>Before you start, take one photo of the mess. It is the shot everyone forgets, and it is the one that makes the after photo worth looking at. A before-and-after pair is the most persuasive image a trade business can own.</p>
+<p>Before you start, take one photo of the mess. It is the shot everyone forgets, and it is the one that makes the after photo worth looking at. A before-and-after pair is the most persuasive image a <a href="/websites-for-tradies/">trade business</a> can own.</p>
 
 <h2>Rule 2: light it properly</h2>
 <p>Phone cameras are excellent in daylight and poor in the dark. Open curtains, turn on the work lights, stand so the light is behind you rather than behind the subject. Never use the flash — it flattens everything and reflects off every surface.</p>
@@ -178,7 +178,7 @@ export default [
     description: 'An honest list of what is not included in a fixed-price single-page build, and who should spend more.',
     lead: 'A fixed price is only useful if the boundary is clear. Here is exactly where ours sits.',
     body: `
-<p>Fixed-price website work gets a bad reputation because the price usually hides a scope. Ours does not, so it is worth being blunt about what is and is not in it.</p>
+<p><a href="/how-much-does-a-website-cost/">Fixed-price website work</a> gets a bad reputation because the price usually hides a scope. Ours does not, so it is worth being blunt about what is and is not in it.</p>
 
 <h2>What $349 covers</h2>
 <p>A single page built around the decision order: hero, services, proof, service area, pricing, FAQ, contact. Fast, mobile-first, compressed images, a working form, basic search setup, and your domain staying in your name.</p>
@@ -188,6 +188,7 @@ export default [
 <li><strong>Copywriting from scratch.</strong> We tidy what you send. Writing it for you is a different job.</li>
 <li><strong>Photography.</strong> You supply the photos, or we use none rather than stock.</li>
 <li><strong>Logo or brand design.</strong> Separate work, and rarely urgent.</li>
+<li><strong>Custom animation and a design polish pass.</strong> Those come with <a href="/premium/">Premium</a>, along with 12 months of support.</li>
 <li><strong>Online booking, e-commerce, member logins.</strong> All possible, none included.</li>
 <li><strong>Ongoing SEO campaigns.</strong> The site is built to rank well; a campaign is ongoing work.</li>
 <li><strong>Multiple pages.</strong> Extra pages, service-specific landing pages and larger sites are priced separately.</li>
@@ -220,7 +221,7 @@ export default [
     description: 'Why the logo is usually the last thing to fix, and what to use in the meantime.',
     lead: 'The logo is the most enjoyable part of a rebrand and the least likely to get you a call. Build the site first.',
     body: `
-<p>Business owners often delay a website waiting for a logo, or pay for a logo and then have no budget left for the site. Both are the wrong order, for the same reason: nobody has ever hired a plumber because of a logo.</p>
+<p>Business owners often delay a website waiting for a logo, or pay for a logo and then have no budget left for the site. Both are the wrong order, for the same reason: nobody has ever hired a <a href="/website-design-for/plumbers/">plumber</a> because of a logo.</p>
 
 <h2>What a logo actually does</h2>
 <p>It helps people recognise you the second time. That is genuinely useful once you have customers, and almost irrelevant before you have traffic.</p>
@@ -323,7 +324,7 @@ export default [
 <h2>Where to put it</h2>
 <ul>
 <li>The hero or just below it, for the duration of the campaign.</li>
-<li>Your Google Business Profile, as an offer post.</li>
+<li>Your <a href="/blog/business-not-showing-on-google-maps-sydney/">Google Business Profile</a>, as an offer post.</li>
 <li>One email or text to past customers who had that service before.</li>
 </ul>
 

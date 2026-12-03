@@ -25,7 +25,7 @@ export default [
 <h2>Score it honestly</h2>
 <p>Seven or eight yes: leave it alone and spend your time on Google reviews instead.</p>
 <p>Four to six: worth a focused fix. Most of these are content and layout changes, not rebuilds.</p>
-<p>Three or fewer: the site is working against you. Patching it usually costs more than starting again with a clear single-page build.</p>
+<p>Three or fewer: the site is working against you. Patching it usually costs more than starting again with a clear <a href="/small-business-website-design-sydney/">single-page build</a>.</p>
 
 <h2>The one check people skip</h2>
 <p>Send yourself an enquiry through the form. Not the design of the form — the actual delivery. A beautiful site with a broken inbox is a business with a silent phone, and it happens more than anyone admits.</p>
@@ -73,7 +73,7 @@ export default [
 <p>It also helps search. Google uses page experience as a signal, and while it is a tiebreaker rather than a trump card, ties are common among small local businesses.</p>
 
 <h2>If you are on a budget</h2>
-<p>Do the images first. In our experience of small business sites, image weight is the single largest cause of slow loads, and it is free to fix.</p>
+<p>Do the images first. In our experience of <a href="/small-business-website-design-sydney/">small business sites</a>, image weight is the single largest cause of slow loads, and it is free to fix.</p>
 `,
     faqs: [
       ['How fast is fast enough?', 'Readable in under three seconds on mobile data. Faster is better, but three seconds is the line where most people stay.'],
@@ -102,11 +102,11 @@ export default [
 </ul>
 
 <h2>When a suburb page is worth writing</h2>
-<p>Write one when you have something real to say about that area: a concentration of work, a local condition that affects your trade, different rules, or a genuinely different service. A plumber who does a lot of work in old fibro homes in one suburb has a reason to write about it. A page that says "we are electricians in Blacktown, call us" does not.</p>
+<p>Write one when you have something real to say about that area: a concentration of work, a local condition that affects your trade, different rules, or a genuinely different service. A <a href="/website-design-for/plumbers/">plumber</a> who does a lot of work in old fibro homes in one suburb has a reason to write about it. A page that says "we are electricians in Blacktown, call us" does not.</p>
 <p>Three good suburb pages beat thirty empty ones.</p>
 
 <h2>Where the names belong</h2>
-<p>Put the suburbs in the service area section, mention a few naturally in your About section, and use your Google Business Profile's service area settings for the rest. Google reads all of it and none of it is duplicated.</p>
+<p>Put the suburbs in the service area section, mention a few naturally in your About section, and use your <a href="/blog/business-not-showing-on-google-maps-sydney/">Google Business Profile</a>'s service area settings for the rest. Google reads all of it and none of it is duplicated.</p>
 
 <h2>The test</h2>
 <p>Read your service area section aloud. Does it sound like a person explaining where they drive, or like a keyword list wearing a sentence? If it is the second, rewrite it. The version that sounds like a person is also the version that converts.</p>
@@ -126,7 +126,7 @@ export default [
     description: 'Why a short form usually beats a mailto link, and how to make either one produce enquiries you can actually answer.',
     lead: 'Both work, but only one of them survives a customer who is on a phone with their email app not set up. Here is the short version.',
     body: `
-<p>Every small business site has some way to get in touch. Most have the wrong one, or three competing ones that split the visitor's attention.</p>
+<p>Every <a href="/small-business-website-design-sydney/">small business site</a> has some way to get in touch. Most have the wrong one, or three competing ones that split the visitor's attention.</p>
 
 <h2>The case for a form</h2>
 <p>A form works on every device, does not depend on the customer having a mail app configured, and captures the details you need in the order you need them. It also gives you a record, which an email does not.</p>
@@ -165,7 +165,7 @@ export default [
     description: 'Why a plumber, a celebrant and a physio need the same website structure, and where they genuinely differ.',
     lead: 'We build for trades, clinics and small services across Sydney. The structure barely changes. The content changes completely.',
     body: `
-<p>It sounds like a marketing claim to say the same website works for an electrician and a wedding celebrant. It is not a claim, it is an observation after building both: the questions a customer asks are almost identical.</p>
+<p>It sounds like a marketing claim to say the same website works for an <a href="/website-design-for/electricians/">electrician</a> and a wedding celebrant. It is not a claim, it is an observation after building both: the questions a customer asks are almost identical.</p>
 
 <h2>The questions every customer asks</h2>
 <ol>
@@ -190,8 +190,8 @@ export default [
 <p>Seven sections. One page. It works because it follows the order of the decision rather than the shape of your business.</p>
 
 <h2>Where trades genuinely differ</h2>
-<p>Compliance. An electrician needs a licence number, a physio needs registration and provider numbers, a builder needs insurance and contract details. Some industries have a regulator customers check, and those details belong on the page — visible, not buried.</p>
-<p>Urgency differs too. Emergency trades lead with response time; celebrants lead with availability and style; clinics lead with practitioners and booking.</p>
+<p>Compliance. An electrician needs a licence number, a <a href="/website-design-for/physiotherapists/">physio</a> needs registration and provider numbers, a builder needs insurance and contract details. Some industries have a regulator customers check, and those details belong on the page — visible, not buried.</p>
+<p>Urgency differs too. Emergency trades lead with response time; celebrants lead with availability and style; <a href="/who-we-build-for/">clinics</a> lead with practitioners and booking.</p>
 
 <h2>What does not differ</h2>
 <p>Speed, a tappable number, plain language, and one call to action. Those four are universal, and they are where most sites fail.</p>
@@ -214,7 +214,7 @@ export default [
     description: 'The four things a visitor needs before they scroll, and the things that can safely move further down.',
     lead: 'On a phone, the first screen is roughly the size of a business card. Spend it on the four facts that decide whether anyone reads the rest.',
     body: `
-<p>Designers call it the hero. Customers call it the bit at the top. Either way it is the most valuable space on your site and most small business sites waste it on atmosphere.</p>
+<p>Designers call it the hero. Customers call it the bit at the top. Either way it is the most valuable space on your site and most <a href="/small-business-website-design-sydney/">small business sites</a> waste it on atmosphere.</p>
 
 <h2>The four things that belong there</h2>
 <ol>
@@ -258,7 +258,7 @@ export default [
 <h2>The three places to change</h2>
 <ol>
 <li><strong>The website.</strong> One line at the top: "Closed Friday 26 January. Back Monday." If you are open, say that instead — being open is a selling point on a public holiday.</li>
-<li><strong>Google Business Profile.</strong> Set special hours for the specific date. This is what shows in maps results, which is where most of the searching happens.</li>
+<li><strong>Google Business Profile.</strong> Set special hours for the specific date. This is what shows in <a href="/blog/business-not-showing-on-google-maps-sydney/">maps results</a>, which is where most of the searching happens.</li>
 <li><strong>Your phone message.</strong> Re-record it, or at least make sure the current one is not promising a 24-hour response.</li>
 </ol>
 
@@ -289,7 +289,7 @@ export default [
     description: 'The empty adjectives that fill small business headlines, and the specific words that make people call instead.',
     lead: 'Affordable, quality, reliable, trusted. Four words that describe every business and therefore none. Here is what to say instead.',
     body: `
-<p>Open ten trade websites and count how many headlines contain "quality", "affordable", "reliable" or "trusted". Then ask yourself which of those words ever made you pick up the phone.</p>
+<p>Open ten <a href="/websites-for-tradies/">trade websites</a> and count how many headlines contain "quality", "affordable", "reliable" or "trusted". Then ask yourself which of those words ever made you pick up the phone.</p>
 <p>They are not lies. They are just unfalsifiable. Every business claims them, including the ones that are none of them, so they carry no information and no weight.</p>
 
 <h2>What the words are trying to say</h2>
@@ -327,7 +327,7 @@ export default [
     description: 'A repeatable structure for each service on your site: the heading, the first line, the proof and the call to action.',
     lead: 'Each service you offer should be a section, not a bullet point. Four short parts, written in ten minutes, doing the work of a landing page.',
     body: `
-<p>Most small business sites list services as bullets: "Blocked drains · Leak repairs · Hot water · Gas fitting". A bullet tells a customer you do it. It does not tell Google what the job involves, and it does not give the customer a reason to pick you for it.</p>
+<p>Most <a href="/small-business-website-design-sydney/">small business sites</a> list services as bullets: "Blocked drains · Leak repairs · Hot water · Gas fitting". A bullet tells a customer you do it. It does not tell Google what the job involves, and it does not give the customer a reason to pick you for it.</p>
 <p>A service section does both. Here is the shape.</p>
 
 <h2>1. A heading with the service and the place</h2>

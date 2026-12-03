@@ -8,7 +8,7 @@ export default [
     description: 'What makes a stranger decide your business is safe to call, and the cheap details that quietly do the work.',
     lead: 'Trust is not a feeling. It is a list of small facts a customer checks without noticing, and most of them cost nothing to add.',
     body: `
-<p>When someone lands on a trade website, they are running a silent checklist: is this a real business, will they turn up, will they rip me off. Ten seconds later they have either tapped the number or gone back to Google.</p>
+<p>When someone lands on a <a href="/websites-for-tradies/">trade website</a>, they are running a silent checklist: is this a real business, will they turn up, will they rip me off. Ten seconds later they have either tapped the number or gone back to Google.</p>
 <p>Here is what they are checking.</p>
 
 <h2>A phone number they can see and tap</h2>
@@ -21,7 +21,7 @@ export default [
 <p>Three reviews from the last few months, with first names and suburbs, beat a page of testimonials attributed to "Satisfied Customer, Sydney". Recency is the part that reads as real.</p>
 
 <h2>Licence, insurance and registration</h2>
-<p>Whatever applies to your trade. An electrician's licence number, a builder's insurance, a health practitioner's registration. These are checkable facts, and checkable facts are the strongest kind.</p>
+<p>Whatever applies to your trade. An <a href="/website-design-for/electricians/">electrician</a>'s licence number, a builder's insurance, a <a href="/who-we-build-for/">health practitioner</a>'s registration. These are checkable facts, and checkable facts are the strongest kind.</p>
 
 <h2>Photos of actual work</h2>
 <p>A stock photo of a smiling man in a hard hat says nothing. A slightly imperfect photo of a real switchboard in a real house says everything: this business does this work, here, now.</p>
@@ -105,14 +105,14 @@ export default [
 <p>Open your site and look at the address bar. Padlock, https, no warning. Then check the <code>www</code> version and the plain <code>http</code> version — both should end up at the secure address, not at an error.</p>
 
 <h2>What hosting actually is</h2>
-<p>A computer somewhere that serves your files. For a static small business site it is a commodity: cheap, fast, and mostly interchangeable. You are not buying power, you are buying reliability and support.</p>
+<p>A computer somewhere that serves your files. For a static <a href="/small-business-website-design-sydney/">small business site</a> it is a commodity: cheap, fast, and mostly interchangeable. You are not buying power, you are buying reliability and support.</p>
 <p>What matters: the site is fast, it stays up, the certificate renews automatically, and you can get your files out if you want to leave.</p>
 
 <h2>The trap to avoid</h2>
 <p>Hosting that comes "free" with a build, where the files cannot be exported and the domain is registered to the provider. That is not hosting, it is a lock-in. You will find out at the worst possible moment.</p>
 
 <h2>What we do</h2>
-<p>Static files, hosted with a certificate that renews itself, on an account the client controls. It costs a few dollars a month and it means nobody is held hostage — including by us.</p>
+<p>Static files, hosted with a certificate that renews itself, on an account the client controls. It <a href="/how-much-does-a-website-cost/">costs a few dollars a month</a> and it means nobody is held hostage — including by us.</p>
 
 <h2>If you see a warning right now</h2>
 <p>Do not ignore it, and do not wait for the redesign. Ask your host to enable the free certificate. It is usually a checkbox and a few minutes.</p>
@@ -139,7 +139,7 @@ export default [
 <li><strong>It filters.</strong> Someone with a $200 budget and a $3,000 job does not waste your quoting time.</li>
 <li><strong>It answers the first question.</strong> Every customer asks about price. Answering it on the page means they arrive at the phone already comfortable.</li>
 <li><strong>It is a differentiator.</strong> Most competitors hide it, so publishing it reads as confidence.</li>
-<li><strong>It earns search traffic.</strong> "How much does X cost in Sydney" is one of the most-searched questions in every trade.</li>
+<li><strong>It earns search traffic.</strong> "How much does X cost in Sydney" is one of the most-searched questions in <a href="/websites-for-tradies/">every trade</a>.</li>
 </ul>
 
 <h2>Why it can hurt</h2>
@@ -182,7 +182,7 @@ export default [
 
 <h2>Where booking works well</h2>
 <ul>
-<li><strong>Fixed-length appointments.</strong> Physio, dental, tutoring, dog grooming, barbering, massage.</li>
+<li><strong>Fixed-length appointments.</strong> <a href="/website-design-for/physiotherapists/">Physio</a>, dental, tutoring, dog grooming, barbering, massage.</li>
 <li><strong>Predictable demand.</strong> You know roughly how many people will book and can staff for it.</li>
 <li><strong>Repeat customers.</strong> People who already know what they want and would rather not ring.</li>
 </ul>
@@ -190,7 +190,7 @@ export default [
 <h2>Where it struggles</h2>
 <ul>
 <li><strong>Emergency work.</strong> Nobody with a burst pipe wants to book a slot next Tuesday. They want a phone answered now.</li>
-<li><strong>Variable job length.</strong> A tradie who does a two-hour job and an eight-hour job cannot offer the same slots.</li>
+<li><strong>Variable job length.</strong> A <a href="/websites-for-tradies/">tradie</a> who does a two-hour job and an eight-hour job cannot offer the same slots.</li>
 <li><strong>Quotes first.</strong> If the job needs assessing before it can be priced, a booking form just adds a step.</li>
 </ul>
 
@@ -222,7 +222,7 @@ export default [
     description: 'Six topics worth writing in autumn, why winter demand starts in April, and how to publish without adding work.',
     lead: 'Search traffic for winter work starts climbing in April and peaks in June. By then it is too late to write about it.',
     body: `
-<p>Every trade has a seasonal curve, and the website is always one season behind. The heater installer gets busy in June and writes a blog post in July, when the searches are already falling.</p>
+<p><a href="/websites-for-tradies/">Every trade</a> has a seasonal curve, and the website is always one season behind. The heater installer gets busy in June and writes a blog post in July, when the searches are already falling.</p>
 <p>Autumn is when you write for winter.</p>
 
 <h2>Why it works</h2>
@@ -343,7 +343,7 @@ export default [
     description: 'The slow ways a site stops working when nobody looks after it, and the quarterly routine that prevents it.',
     lead: 'Websites do not break all at once. They decay — a dead link here, an old price there — until a customer notices before you do.',
     body: `
-<p>A website is not a poster. It has moving parts: plugins that update, forms that stop delivering, phone numbers that change, images that get deleted from a library. Left alone for two years, most small business sites are quietly broken in three or four places.</p>
+<p>A website is not a poster. It has moving parts: plugins that update, forms that stop delivering, phone numbers that change, images that get deleted from a library. Left alone for two years, most <a href="/small-business-website-design-sydney/">small business sites</a> are quietly broken in three or four places.</p>
 
 <h2>What usually breaks first</h2>
 <ul>
@@ -366,7 +366,7 @@ export default [
 <li>Read your prices and hours.</li>
 <li>Click three links you know about.</li>
 </ol>
-<p>Ten minutes, four times a year. That is the whole maintenance plan for a static site.</p>
+<p>Ten minutes, four times a year. That is the whole maintenance plan for a static site. If you would rather hand it to someone else, <a href="/premium/">Premium</a> includes 12 months of small updates.</p>
 
 <h2>If it has been years</h2>
 <p>Do the five checks first. If two or more fail, it is probably worth rebuilding rather than patching — a fast single-page site with current content is often cheaper than chasing problems one at a time.</p>
