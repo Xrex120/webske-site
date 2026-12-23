@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bookings · Mobile Allied Health</title>
+    <link rel="stylesheet" href="/app.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <div id="nav"></div>
+      <main class="main">
+        <div id="toast"></div>
+        <header class="page-head">
+          <div>
+            <h1>Booking requests</h1>
+            <p>Requests made on the public booking page. Confirm one to put it on the calendar, or send it straight into Splose.</p>
+          </div>
+          <a class="btn ghost" href="/book" target="_blank" rel="noopener">Open public booking page ↗</a>
+        </header>
+
+        <section class="grid cols-4" id="counts"></section>
+        <section class="card" style="margin-top: 16px">
+          <div class="card-head">
+            <h2>All requests</h2>
+            <span class="small muted" id="hint"></span>
+          </div>
+          <div id="table"></div>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/js/bookings.js"></script>
+  </body>
+</html>

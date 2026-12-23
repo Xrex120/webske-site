@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Splose · Mobile Allied Health</title>
+    <link rel="stylesheet" href="/app.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <div id="nav"></div>
+      <main class="main">
+        <div id="toast"></div>
+        <header class="page-head">
+          <div>
+            <h1>Splose connection</h1>
+            <p>Practitioners, client addresses, services and appointments are read from your Splose workspace with your API key.</p>
+          </div>
+          <span class="pill muted" id="mode-pill">—</span>
+        </header>
+
+        <section class="grid cols-2">
+          <div class="card">
+            <div class="card-head">
+              <h2>Status</h2>
+              <span class="pill muted" id="conn-pill">Checking…</span>
+            </div>
+            <div id="status"></div>
+            <div class="row-between" style="margin-top: 16px">
+              <button class="btn" id="sync-btn" type="button">Sync from Splose</button>
+              <span class="small muted">Rate limit: 60 calls/min</span>
+            </div>
+            <div id="sync-result" style="margin-top: 12px"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h2>Practice settings</h2></div>
+            <form id="settings-form" class="stack">
+              <div>
+                <label class="field" for="practiceName">Practice name</label>
+                <input id="practiceName" name="practiceName" />
+              </div>
+              <div class="form-row two">
+                <div>
+                  <label class="field" for="workdayStart">Day starts</label>
+                  <input id="workdayStart" name="workdayStart" type="time" />
+                </div>
+                <div>
+                  <label class="field" for="workdayEnd">Day ends</label>
+                  <input id="workdayEnd" name="workdayEnd" type="time" />
+                </div>
+              </div>
+              <div class="form-row three">
+                <div>
+                  <label class="field" for="slotMinutes">Slot length</label>
+                  <input id="slotMinutes" name="slotMinutes" type="number" min="15" step="5" />
+                </div>
+                <div>
+                  <label class="field" for="travelBufferMinutes">Travel buffer</label>
+                  <input id="travelBufferMinutes" name="travelBufferMinutes" type="number" min="0" step="5" />
+                </div>
+                <div>
+                  <label class="field" for="bookingHorizonDays">Booking horizon (days)</label>
+                  <input id="bookingHorizonDays" name="bookingHorizonDays" type="number" min="1" max="90" />
+                </div>
+              </div>
+              <div class="form-row two">
+                <div>
+                  <label class="field" for="roadFactor">Road factor</label>
+                  <input id="roadFactor" name="roadFactor" type="number" min="1" max="3" step="0.05" />
+                </div>
+                <div>
+                  <label class="field" for="ratePerKm">Cost per km ($)</label>
+                  <input id="ratePerKm" name="ratePerKm" type="number" min="0" step="0.01" />
+                </div>
+              </div>
+              <div class="row-between">
+                <span class="small muted">Road factor converts straight-line km into an estimated driving distance.</span>
+                <button class="btn" type="submit">Save settings</button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top: 16px">
+          <div class="card-head"><h2>What comes from Splose</h2></div>
+          <table>
+            <thead><tr><th>In this app</th><th>From Splose</th><th>Used by</th></tr></thead>
+            <tbody>
+              <tr><td>Practitioners</td><td class="mono">GET /v1/practitioners</td><td>Travel report, booking</td></tr>
+              <tr><td>Client addresses</td><td class="mono">GET /v1/locations</td><td>Travel distance, booking</td></tr>
+              <tr><td>Services</td><td class="mono">GET /v1/services</td><td>Booking length</td></tr>
+              <tr><td>Clients</td><td class="mono">GET /v1/patients</td><td>Appointment list</td></tr>
+              <tr><td>Appointments (90 days back, 30 forward)</td><td class="mono">GET /v1/appointments</td><td>Travel report, availability</td></tr>
+              <tr><td>Booking sent to Splose</td><td class="mono">POST /v1/patients + /v1/appointments</td><td>Bookings page</td></tr>
+            </tbody>
+          </table>
+          <div class="notice info" style="margin-top: 14px">
+            Splose does not expose practitioner rosters or coordinates through its API, so bookings assume Monday–Friday workdays and addresses are geocoded from the suburb. Adjust the day boundaries above to match the practice.
+          </div>
+        </section>
+
+        <section class="card" style="margin-top: 16px">
+          <div class="card-head"><h2>Demo data</h2></div>
+          <div class="row-between">
+            <span class="small muted">Restores the sample practice (practitioners, clients, appointments and bookings). Only available while running on demo data.</span>
+            <button class="btn danger small" id="reset-btn" type="button">Reset demo data</button>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/js/splose.js"></script>
+  </body>
+</html>

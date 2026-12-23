@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Book a home visit</title>
+    <link rel="stylesheet" href="/app.css" />
+    <style>
+      body { background: var(--paper); }
+      .public-top { display: flex; align-items: center; justify-content: space-between; padding: 18px 22px; max-width: 860px; margin: 0 auto; }
+      .public-top .brand-mark { width: 30px; height: 30px; border-radius: 9px; }
+      .public-top .brand-name { color: var(--ink); }
+      .public-top .brand-sub { color: var(--muted); }
+      .public-top a { font-size: 0.82rem; color: var(--muted); text-decoration: none; }
+      .public-top a:hover { color: var(--brand-dark); }
+    </style>
+  </head>
+  <body>
+    <div class="public-top">
+      <div class="brand">
+        <div class="brand-mark" style="background: linear-gradient(140deg, #2dd4bf, #0f766e); color: #062e2b">CA</div>
+        <div>
+          <div class="brand-name" id="practice-name">Coastal Allied Health</div>
+          <div class="brand-sub">Mobile visits</div>
+        </div>
+      </div>
+      <a href="/">Practice admin →</a>
+    </div>
+
+    <div class="book-wrap">
+      <header class="book-hero">
+        <div class="eyebrow">Home visits</div>
+        <h1>Book a visit at your place</h1>
+        <p>We come to you. Choose a time that fits around your therapist's other visits nearby, so you're not waiting on a long drive.</p>
+      </header>
+
+      <div class="steps" id="steps">
+        <span class="step active">1 · Your area</span>
+        <span class="step">2 · Choose a time</span>
+        <span class="step">3 · Your details</span>
+      </div>
+
+      <div id="toast"></div>
+      <section id="stage"></section>
+    </div>
+
+    <script type="module" src="/js/book.js"></script>
+  </body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dashboard · Mobile Allied Health</title>
+    <link rel="stylesheet" href="/app.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <div id="nav"></div>
+      <main class="main">
+        <div id="toast"></div>
+        <header class="page-head">
+          <div>
+            <h1>Dashboard</h1>
+            <p>Today's mobile visits, distance travelled this month and booking requests waiting on you.</p>
+          </div>
+          <div id="mode-pill" class="pill muted">Loading…</div>
+        </header>
+
+        <section class="grid cols-4" id="kpis"></section>
+
+        <section class="grid cols-2" style="margin-top: 16px">
+          <div class="card">
+            <div class="card-head">
+              <h2>Today's schedule</h2>
+              <span class="small muted" id="today-label"></span>
+            </div>
+            <div id="schedule"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h2>Splose</h2>
+              <span class="pill muted" id="splose-pill">Checking…</span>
+            </div>
+            <div id="splose-summary"></div>
+            <div class="row-between" style="margin-top: 16px">
+              <button class="btn ghost small" id="sync-btn" type="button">Sync now</button>
+              <a class="small" href="/splose">Connection settings →</a>
+            </div>
+            <div id="sync-result" style="margin-top: 12px"></div>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top: 16px">
+          <div class="card-head">
+            <h2>Booking requests</h2>
+            <a class="small" href="/bookings">View all →</a>
+          </div>
+          <div id="pending-bookings"></div>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/js/dashboard.js"></script>
+  </body>
+</html>

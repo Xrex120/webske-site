@@ -1,0 +1,14 @@
+{
+  "name": "mobile-allied-health-scheduler",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mobile allied health scheduling: Splose sync, travel (km) reporting and location-aware self-booking.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

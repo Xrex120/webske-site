@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Travel report · Mobile Allied Health</title>
+    <link rel="stylesheet" href="/app.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <div id="nav"></div>
+      <main class="main">
+        <div id="toast"></div>
+        <header class="page-head">
+          <div>
+            <h1>Travel report</h1>
+            <p>Kilometres each practitioner drove between client visits, with the leg-by-leg breakdown behind every total.</p>
+          </div>
+          <span class="pill muted" id="mode-pill">—</span>
+        </header>
+
+        <section class="card">
+          <form id="filters" class="form-row three">
+            <div>
+              <label class="field" for="from">From</label>
+              <input type="date" id="from" name="from" />
+            </div>
+            <div>
+              <label class="field" for="to">To</label>
+              <input type="date" id="to" name="to" />
+            </div>
+            <div>
+              <label class="field" for="practitionerId">Practitioner</label>
+              <select id="practitionerId" name="practitionerId">
+                <option value="all">All practitioners</option>
+              </select>
+            </div>
+          </form>
+          <div class="row-between" style="margin-top: 14px">
+            <label class="check"><input type="checkbox" id="includeBase" checked /> Include trips from and back to home base</label>
+            <button class="btn" type="submit" form="filters">Update report</button>
+          </div>
+        </section>
+
+        <section class="grid cols-4" id="totals" style="margin-top: 16px"></section>
+
+        <section id="results" style="margin-top: 16px"></section>
+
+        <p class="small muted" style="margin-top: 18px" id="method"></p>
+      </main>
+    </div>
+    <script type="module" src="/js/travel.js"></script>
+  </body>
+</html>
